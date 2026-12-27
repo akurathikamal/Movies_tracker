@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bengaluru Cinema Tracker — Single Screens &amp; Multiplexes</title>
+  <meta name="description" content="A personal Bengaluru cinema directory website to track every single-screen theatre, multiplex, and auditorium screen you have watched a movie in. Saved locally in your browser." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Site Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brandLink">
+        <img src="favicon.svg" alt="" class="brand-icon" width="32" height="32" />
+        <div class="brand-text">
+          <span class="brand-title">Bengaluru Cinemas</span>
+          <span class="brand-sub">Personal Theatre &amp; Screen Log</span>
+        </div>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <button type="button" class="nav-link active" data-view="directory">Directory</button>
+        <button type="button" class="nav-link" data-view="diary">
+          Watch Diary
+          <span class="nav-badge" id="navDiaryCount">0</span>
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <span class="save-indicator" id="saveIndicator" title="All ticks and movie logs save automatically in your browser's localStorage">
+          <span class="save-dot"></span>
+          <span id="saveText">Saved locally</span>
+        </span>
+        <button type="button" class="btn btn-primary btn-sm" id="addTheatreBtn">
+          <span class="btn-icon">+</span> Add Theatre
+        </button>
+        <button type="button" class="icon-btn" id="themeToggle" title="Toggle light / dark theme" aria-label="Toggle theme">
+          <span id="themeIcon">☀</span>
+        </button>
+        <button type="button" class="icon-btn" id="backupMenuBtn" title="Export, import, or reset data" aria-label="Backup and data options">
+          ⋮
+        </button>
+      </div>
+    </div>
+
+    <!-- Backup Dropdown -->
+    <div class="dropdown-menu" id="backupMenu" hidden>
+      <button type="button" class="dropdown-item" id="exportBtn">⬇ Export backup (JSON)</button>
+      <label class="dropdown-item" for="importFileInput">
+        ⬆ Import backup (JSON)
+        <input type="file" id="importFileInput" accept="application/json" hidden />
+      </label>
+      <div class="dropdown-divider"></div>
+      <button type="button" class="dropdown-item" id="expandAllBtn">⊞ Expand all screens</button>
+      <button type="button" class="dropdown-item" id="collapseAllBtn">⊟ Collapse all screens</button>
+      <div class="dropdown-divider"></div>
+      <button type="button" class="dropdown-item danger" id="resetProgressBtn">↺ Reset seen progress</button>
+      <button type="button" class="dropdown-item danger" id="resetAllBtn">✕ Restore default list</button>
+    </div>
+  </header>
+
+  <main id="top" class="container main-content">
+    <!-- Hero & Live Progress Summary -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Namma Bengaluru Cinema Directory</p>
+        <h1>Track every theatre &amp; screen you’ve visited.</h1>
+        <p class="hero-lead">
+          Tick a single-screen hall, a twin theatre, or individual multiplex auditoriums whenever you catch a film.
+          Optionally log the movie name and date — everything saves automatically in your browser’s local storage.
+        </p>
+      </div>
+
+      <div class="stats-panel" aria-label="Your progress">
+        <div class="stat-card">
+          <div class="stat-top">
+            <span class="stat-label">Theatres Seen</span>
+            <span class="stat-pct" id="statTheatrePct">0%</span>
+          </div>
+          <div class="stat-value">
+            <span id="statTheatresSeen">0</span>
+            <span class="stat-total">/ <span id="statTheatresTotal">0</span></span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" id="barTheatres"></div></div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-top">
+            <span class="stat-label">Screens Ticked</span>
+            <span class="stat-pct" id="statScreenPct">0%</span>
+          </div>
+          <div class="stat-value">
+            <span id="statScreensSeen">0</span>
+            <span class="stat-total">/ <span id="statScreensTotal">0</span></span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill accent" id="barScreens"></div></div>
+        </div>
+
+        <div class="stat-card stat-mini-grid">
+          <div class="mini-stat">
+            <span class="mini-label">Single Screens</span>
+            <strong id="statSingleSeen">0 / 0</strong>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-label">Multiplexes</span>
+            <strong id="statMultiSeen">0 / 0</strong>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-label">Movies Logged</span>
+            <strong id="statMoviesLogged">0</strong>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-label">Format Highlights</span>
+            <strong id="statSpecialSeen">0</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Disclaimer Note -->
+    <div class="info-banner">
+      <span>
+        <strong>Directory note:</strong> Because smaller halls open, close, or convert frequently, no static list is 100% exhaustive, and twin halls (like Narthaki/Sapna) or mini-plexes (like Rockline &amp; V Cinemas) blur the line.
+        You can edit screens, add new theatres, or log exact auditorium formats anytime.
+      </span>
+    </div>
+
+    <!-- DIRECTORY VIEW -->
+    <section id="directoryView">
+      <!-- Sticky Controls / Filter Toolbar -->
+      <div class="controls-bar">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Search theatre, area, mall, format (IMAX, 4DX, Onyx), or logged movie..."
+            autocomplete="off"
+          />
+          <button type="button" class="clear-search" id="clearSearchBtn" hidden aria-label="Clear search">✕</button>
+        </div>
+
+        <div class="filter-row">
+          <div class="segmented" role="group" aria-label="Category filter">
+            <button type="button" class="seg-btn active" data-category="all">All</button>
+            <button type="button" class="seg-btn" data-category="single">Single Screens</button>
+            <button type="button" class="seg-btn" data-category="multiplex">Multiplexes</button>
+          </div>
+
+          <div class="segmented" role="group" aria-label="Status filter">
+            <button type="button" class="seg-btn active" data-status="all">All</button>
+            <button type="button" class="seg-btn" data-status="unseen">Unseen</button>
+            <button type="button" class="seg-btn" data-status="seen">Seen</button>
+            <button type="button" class="seg-btn" data-status="completed">All Screens Done</button>
+          </div>
+
+          <select id="groupSelect" class="select-input" aria-label="Filter by zone or chain">
+            <option value="all">All Zones &amp; Chains</option>
+          </select>
+
+          <select id="sortSelect" class="select-input" aria-label="Sort theatres">
+            <option value="directory">Directory Order</option>
+            <option value="name">Name (A–Z)</option>
+            <option value="seen-first">Seen First</option>
+            <option value="unseen-first">Unseen First</option>
+            <option value="most-screens">Most Screens</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Zone / Chain Jump Chips -->
+      <div class="chip-strip" id="groupChips" aria-label="Quick zone and chain filters"></div>
+
+      <!-- Results Count -->
+      <div class="results-meta">
+        <span id="resultsCount">Showing 0 theatres</span>
+        <button type="button" class="text-btn" id="clearFiltersBtn" hidden>Reset filters</button>
+      </div>
+
+      <!-- Directory Sections Rendered Here -->
+      <div id="directoryContent" class="directory-content"></div>
+    </section>
+
+    <!-- WATCH DIARY VIEW -->
+    <section id="diaryView" hidden>
+      <div class="diary-header">
+        <div>
+          <h2>Movie Watch Diary</h2>
+          <p class="muted">Every movie you’ve logged across Bengaluru theatres and screens, newest first.</p>
+        </div>
+        <div class="diary-search-wrap">
+          <input type="search" id="diarySearchInput" placeholder="Filter logged movies or theatres..." />
+        </div>
+      </div>
+      <div id="diaryList" class="diary-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Saved privately in your browser via <code>localStorage</code>. No account or server required.</p>
+      <p class="muted">Tip: Export a JSON backup occasionally if you clear browser data or switch computers.</p>
+    </div>
+  </footer>
+
+  <!-- MOVIE LOG MODAL (for a specific screen or theatre) -->
+  <div class="modal-backdrop" id="logModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="logModalTitle">
+      <div class="modal-header">
+        <div>
+          <p class="modal-eyebrow" id="logModalEyebrow">Log Movie Visit</p>
+          <h3 id="logModalTitle">Theatre Name</h3>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="logModal" aria-label="Close">✕</button>
+      </div>
+
+      <form id="logMovieForm" class="modal-body">
+        <input type="hidden" id="logTheatreId" />
+        <input type="hidden" id="logScreenId" />
+
+        <div class="form-row">
+          <label for="logMovieInput">Movie Title</label>
+          <input type="text" id="logMovieInput" placeholder="e.g., Kantara, Interstellar, Sapta Sagaradaache Ello..." required />
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="logDateInput">Date Watched</label>
+            <input type="date" id="logDateInput" />
+          </div>
+          <div class="form-row">
+            <label for="logRatingInput">Rating (optional)</label>
+            <select id="logRatingInput">
+              <option value="">No rating</option>
+              <option value="5">★★★★★ (5/5)</option>
+              <option value="4">★★★★☆ (4/5)</option>
+              <option value="3">★★★☆☆ (3/5)</option>
+              <option value="2">★★☆☆☆ (2/5)</option>
+              <option value="1">★☆☆☆☆ (1/5)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="logNoteInput">Seat / Experience Note (optional)</label>
+          <textarea id="logNoteInput" rows="2" placeholder="e.g., Row J center, crystal clear Atmos sound"></textarea>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" data-close-modal="logModal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save &amp; Mark Seen</button>
+        </div>
+      </form>
+
+      <div class="modal-history" id="logHistorySection" hidden>
+        <h4>Previous movies logged here</h4>
+        <ul id="logHistoryList" class="history-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADD / EDIT THEATRE MODAL -->
+  <div class="modal-backdrop" id="theatreModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="theatreModalTitle">
+      <div class="modal-header">
+        <div>
+          <p class="modal-eyebrow">Directory Entry</p>
+          <h3 id="theatreModalTitle">Add a Theatre</h3>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="theatreModal" aria-label="Close">✕</button>
+      </div>
+
+      <form id="theatreForm" class="modal-body">
+        <div class="form-row">
+          <label for="newTheatreName">Theatre Name *</label>
+          <input type="text" id="newTheatreName" placeholder="e.g., PVR New Mall" required />
+        </div>
+
+        <div class="form-row">
+          <label for="newTheatreArea">Area / Mall / Road *</label>
+          <input type="text" id="newTheatreArea" placeholder="e.g., Indiranagar 100 Feet Road" required />
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="newTheatreCategory">Category</label>
+            <select id="newTheatreCategory">
+              <option value="single">Single-Screen / Independent</option>
+              <option value="multiplex">Multiplex</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="newTheatreGroup">Zone / Chain</label>
+            <select id="newTheatreGroup"></select>
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="newTheatreScreenCount">Number of Screens</label>
+            <input type="number" id="newTheatreScreenCount" min="1" max="30" value="1" />
+          </div>
+          <div class="form-row">
+            <label for="newTheatreNote">Short Note (optional)</label>
+            <input type="text" id="newTheatreNote" placeholder="e.g., 4K Atmos / Newly opened" />
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" data-close-modal="theatreModal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Add to Directory</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MANAGE SCREENS MODAL -->
+  <div class="modal-backdrop" id="screensModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="screensModalTitle">
+      <div class="modal-header">
+        <div>
+          <p class="modal-eyebrow">Edit Screens</p>
+          <h3 id="screensModalTitle">Theatre Name</h3>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="screensModal" aria-label="Close">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <p class="muted small-text">Rename auditoriums, update formats (IMAX, 4DX, Dolby Atmos, Onyx LED, etc.), or add/remove screens.</p>
+        <ul id="manageScreensList" class="manage-screens-list"></ul>
+
+        <form id="addScreenForm" class="inline-add-form">
+          <input type="text" id="addScreenName" placeholder="New screen name (e.g., Screen 8)" required />
+          <input type="text" id="addScreenFormat" placeholder="Format (optional, e.g., 4DX)" />
+          <button type="submit" class="btn btn-primary btn-sm">+ Add</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+name: flutter_beng
+description: Bengaluru single-screen & multiplex theatre tracker with offline-first SQLite and automatic Firebase Firestore permanent cloud sync.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Local permanent SQLite database (offline-first source of truth)
+  sqflite: ^2.4.1
+  sqflite_common_ffi: ^2.3.4+4
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  shared_preferences: ^2.3.4
+
+  # Network detection for automatic cloud sync when internet is available
+  connectivity_plus: ^6.1.1
+
+  # Cloud permanent database (Firebase Cloud Firestore Spark free tier)
+  firebase_core: ^3.10.0
+  cloud_firestore: ^5.6.1
+  firebase_auth: ^5.4.0
+  flutter_dotenv: ^5.2.1
+
+  # Backup export / import (JSON compatible with the web version)
+  file_picker: ^8.1.7
+  share_plus: ^10.1.3
+
+  # Formatting, links & icons
+  url_launcher: ^6.3.1
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/bengaluru_theatres.json
+    - assets/data/india_places.json
+    - .env

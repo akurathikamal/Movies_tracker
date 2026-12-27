@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "abhinay-gandhinagar",
+    "name": "Abhinay Theatre",
+    "area": "BVK Iyengar Road, Gandhinagar",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "abhinay-gandhinagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "anupama-gandhinagar",
+    "name": "Anupama Theatre",
+    "area": "Gandhinagar",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "anupama-gandhinagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "bhumika-gandhinagar",
+    "name": "Bhumika Digital",
+    "area": "Gandhinagar",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "bhumika-gandhinagar-s1",
+        "name": "Main Screen",
+        "format": "Digital"
+      }
+    ]
+  },
+  {
+    "id": "narthaki-sapna-gandhinagar",
+    "name": "Narthaki & Sapna",
+    "area": "Gandhinagar",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "Twin single-screen setup",
+    "screens": [
+      {
+        "id": "narthaki-sapna-gandhinagar-s1",
+        "name": "Narthaki (Screen 1)",
+        "format": "Twin Hall"
+      },
+      {
+        "id": "narthaki-sapna-gandhinagar-s2",
+        "name": "Sapna (Screen 2)",
+        "format": "Twin Hall"
+      }
+    ]
+  },
+  {
+    "id": "santosh-gandhinagar",
+    "name": "Santosh Theatre",
+    "area": "Kempegowda Road, Gandhinagar",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "santosh-gandhinagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "swagath-poornima-jc",
+    "name": "Swagath Poornima",
+    "area": "JC Road",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "swagath-poornima-jc-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "swagath-shankarnag-mg",
+    "name": "Swagath ShankarNag",
+    "area": "MG Road",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "swagath-shankarnag-mg-s1",
+        "name": "Main Screen",
+        "format": "Samsung Onyx LED"
+      }
+    ]
+  },
+  {
+    "id": "triveni-gandhinagar",
+    "name": "Triveni Theatre",
+    "area": "Kempegowda Road, Gandhinagar",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "triveni-gandhinagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "balaji-tavarekere",
+    "name": "Balaji Theatre",
+    "area": "Tavarekere",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "balaji-tavarekere-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "brundha-hongasandra",
+    "name": "Brundha 4K Atmos Cinema",
+    "area": "Hongasandra / Devarachikkanahalli Main Road",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "brundha-hongasandra-s1",
+        "name": "Main Screen",
+        "format": "4K Dolby Atmos"
+      }
+    ]
+  },
+  {
+    "id": "chandrodaya-vidyapeeta",
+    "name": "Chandrodaya Cinemas",
+    "area": "Vidyapeeta Circle",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "chandrodaya-vidyapeeta-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "kamakya-banashankari",
+    "name": "Kamakya Theatre",
+    "area": "Banashankari",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "kamakya-banashankari-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "lakshmi-tavarekere",
+    "name": "Lakshmi Theatre",
+    "area": "Tavarekere",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "lakshmi-tavarekere-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "manasa-konanakunte",
+    "name": "Manasa Theatre",
+    "area": "Konanakunte",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "manasa-konanakunte-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "sandhya-madiwala",
+    "name": "Sandhya Cinema",
+    "area": "Madiwala / BTM Layout 1st Stage",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sandhya-madiwala-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "siddalingeshwara-jpnagar",
+    "name": "Siddalingeshwara Theatre",
+    "area": "JP Nagar",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "siddalingeshwara-jpnagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "siddeshwara-jpnagar",
+    "name": "Siddeshwara Theatre",
+    "area": "JP Nagar",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "siddeshwara-jpnagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "sri-krishna-bommanahalli",
+    "name": "Sri Krishna Theatre",
+    "area": "Bommanahalli",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-krishna-bommanahalli-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "sri-lakshmi-gottigere",
+    "name": "Sri Lakshmi Theatre",
+    "area": "Gottigere",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-lakshmi-gottigere-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "sri-renuka-prasanna-jpnagar",
+    "name": "Sri Renuka Prasanna Theatre",
+    "area": "JP Nagar",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-renuka-prasanna-jpnagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "sri-srinivasa-padmanabhanagar",
+    "name": "Sri Srinivasa Theatre",
+    "area": "Padmanabhanagar",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-srinivasa-padmanabhanagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "sri-venkateshwara-girinagar",
+    "name": "Sri Venkateshwara Digital",
+    "area": "Girinagar",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-venkateshwara-girinagar-s1",
+        "name": "Main Screen",
+        "format": "Digital"
+      }
+    ]
+  },
+  {
+    "id": "srinivasa-sgpalya",
+    "name": "Srinivasa Cinema",
+    "area": "SG Palya",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "srinivasa-sgpalya-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "urvashi-lalbagh",
+    "name": "Urvashi Theatre",
+    "area": "Lalbagh Road",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "urvashi-lalbagh-s1",
+        "name": "Main Screen",
+        "format": "4K Dolby Atmos"
+      }
+    ]
+  },
+  {
+    "id": "vaishnavi-vaibhavi-uttarahalli",
+    "name": "Vaishnavi & Vaibhavi Cinemas",
+    "area": "Uttarahalli",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "Dual-screen independent cinema",
+    "screens": [
+      {
+        "id": "vaishnavi-vaibhavi-uttarahalli-s1",
+        "name": "Vaishnavi (Screen 1)",
+        "format": "Twin Hall"
+      },
+      {
+        "id": "vaishnavi-vaibhavi-uttarahalli-s2",
+        "name": "Vaibhavi (Screen 2)",
+        "format": "Twin Hall"
+      }
+    ]
+  },
+  {
+    "id": "vinayaka-harinagar",
+    "name": "Vinayaka Cinemas",
+    "area": "Harinagar",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "vinayaka-harinagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "aanjana-magadi",
+    "name": "Aanjana Chitra Mandira",
+    "area": "Magadi Road",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "aanjana-magadi-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "akash-laggere",
+    "name": "Akash Cinemas",
+    "area": "Laggere",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "akash-laggere-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "aruna-srirampuram",
+    "name": "Aruna Theatre",
+    "area": "Srirampuram",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "aruna-srirampuram-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "maruthi-rajgopalnagar",
+    "name": "Maruthi Cinemas",
+    "area": "Rajgopalnagar",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "maruthi-rajgopalnagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "mohan-sunkadakatte",
+    "name": "Mohan Cinema",
+    "area": "Sunkadakatte",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "mohan-sunkadakatte-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "navrang-rajajinagar",
+    "name": "Navrang Theatre",
+    "area": "Rajajinagar",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "navrang-rajajinagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "prasanna-magadi",
+    "name": "Prasanna Digital",
+    "area": "Magadi Road",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "prasanna-magadi-s1",
+        "name": "Main Screen",
+        "format": "Digital"
+      }
+    ]
+  },
+  {
+    "id": "robin-kengeri",
+    "name": "Robin Theater",
+    "area": "Kengeri Upanagara",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "robin-kengeri-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "sampige-malleshwaram",
+    "name": "Sampige Digital",
+    "area": "Malleshwaram",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sampige-malleshwaram-s1",
+        "name": "Main Screen",
+        "format": "Digital"
+      }
+    ]
+  },
+  {
+    "id": "sri-vajreshwari-ullal",
+    "name": "Sri Vajreshwari Cinemas",
+    "area": "Ullal",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-vajreshwari-ullal-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "veerabhadreshwara-kamalanagar",
+    "name": "Veerabhadreshwara Theatre",
+    "area": "Kamalanagar",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "veerabhadreshwara-kamalanagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "veeresh-magadi",
+    "name": "Veeresh Cinemas",
+    "area": "Magadi Road",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "Twin-screen setup near Toll Gate",
+    "screens": [
+      {
+        "id": "veeresh-magadi-s1",
+        "name": "Screen 1",
+        "format": "Main Hall"
+      },
+      {
+        "id": "veeresh-magadi-s2",
+        "name": "Screen 2",
+        "format": "Twin Hall"
+      }
+    ]
+  },
+  {
+    "id": "victory-kamakshipalya",
+    "name": "Victory Cinema",
+    "area": "Kamakshipalya (Magadi Road)",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "victory-kamakshipalya-s1",
+        "name": "Main Screen",
+        "format": "4K Laser Dolby Atmos"
+      }
+    ]
+  },
+  {
+    "id": "vr-mallathahalli",
+    "name": "VR Cinemas",
+    "area": "Mallathahalli",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "vr-mallathahalli-s1",
+        "name": "Main Screen",
+        "format": "4K 7.1 Atmos"
+      }
+    ]
+  },
+  {
+    "id": "ashoka-chikkabanavara",
+    "name": "Ashoka Cinemas",
+    "area": "Chikkabanavara",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "ashoka-chikkabanavara-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "bharathi-peenya",
+    "name": "Bharathi Theatre",
+    "area": "Peenya",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "bharathi-peenya-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "ganesh-yelahanka",
+    "name": "Ganesh Theatre",
+    "area": "Yelahanka",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "ganesh-yelahanka-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "goverdhan-yeshwantpur",
+    "name": "Goverdhan Theatre",
+    "area": "Yeshwantpur",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "goverdhan-yeshwantpur-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "murali-mathikere",
+    "name": "Murali Cinemas (Gokula)",
+    "area": "Mathikere",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "murali-mathikere-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "prakash-yelahanka",
+    "name": "Prakash Theatre",
+    "area": "Yelahanka",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "prakash-yelahanka-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "rockline-dasarahalli",
+    "name": "Rockline Cinemas",
+    "area": "T. Dasarahalli / Jalahalli Cross",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "4-screen mini-plex at Rockline Mall",
+    "screens": [
+      {
+        "id": "rockline-dasarahalli-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "rockline-dasarahalli-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "rockline-dasarahalli-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "rockline-dasarahalli-s4",
+        "name": "Screen 4",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "sln-hesaraghatta",
+    "name": "SLN Theatre",
+    "area": "Hesaraghatta",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sln-hesaraghatta-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "sri-radhakrishna-rtnagar",
+    "name": "Sri Radhakrishna Theatre",
+    "area": "RT Nagar",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-radhakrishna-rtnagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "sri-rajmurali-sahakarnagar",
+    "name": "Sri Rajmurali Theatre",
+    "area": "Sahakar Nagar / Kodigehalli",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-rajmurali-sahakarnagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "vaibhav-sanjaynagar",
+    "name": "Vaibhav Digital",
+    "area": "Sanjaynagar",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "vaibhav-sanjaynagar-s1",
+        "name": "Main Screen",
+        "format": "Digital"
+      }
+    ]
+  },
+  {
+    "id": "vainidhi-singapura",
+    "name": "Vainidhi Cinemas",
+    "area": "Singapura",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "vainidhi-singapura-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "amruth-lingarajapuram",
+    "name": "Amruth Digital",
+    "area": "Lingarajapuram",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "amruth-lingarajapuram-s1",
+        "name": "Main Screen",
+        "format": "Digital"
+      }
+    ]
+  },
+  {
+    "id": "kino-seegehalli",
+    "name": "Kino Cinemas",
+    "area": "Seegehalli, Kadugodi",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "kino-seegehalli-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "mukunda-msnagar",
+    "name": "Mukunda Theatre",
+    "area": "MS Nagar",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "mukunda-msnagar-s1",
+        "name": "Main Screen",
+        "format": "4K Dolby Atmos"
+      }
+    ]
+  },
+  {
+    "id": "pushpanjali-bnarayanapura",
+    "name": "Pushpanjali Theatre",
+    "area": "B. Narayanapura",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "pushpanjali-bnarayanapura-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "ravi-ejipura",
+    "name": "Ravi Digital",
+    "area": "Ejipura",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "ravi-ejipura-s1",
+        "name": "Main Screen",
+        "format": "Digital"
+      }
+    ]
+  },
+  {
+    "id": "sri-balaji-viveknagar",
+    "name": "Sri Balaji",
+    "area": "Viveknagar",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-balaji-viveknagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "sri-lakshmi-ramamurthynagar",
+    "name": "Sri Lakshmi Theatre",
+    "area": "Ramamurthy Nagar",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-lakshmi-ramamurthynagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "sri-thirumala-agara",
+    "name": "Sri Thirumala Theatre",
+    "area": "Agara",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-thirumala-agara-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "sri-vinayaka-djhalli",
+    "name": "Sri Vinayaka",
+    "area": "DJ Halli",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-vinayaka-djhalli-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "sri-vinayaka-varthur",
+    "name": "Sri Vinayaka Cinemas",
+    "area": "Varthur",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-vinayaka-varthur-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "sri-vinayaka-marathahalli",
+    "name": "Sri Vinayaka Theatre (Cineluxe)",
+    "area": "Marathahalli",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-vinayaka-marathahalli-s1",
+        "name": "Main Screen",
+        "format": "4K RGB Laser Atmos"
+      }
+    ]
+  },
+  {
+    "id": "v-cinemas-tcpalya",
+    "name": "V Cinemas",
+    "area": "TC Palya Main Road, Ramamurthy Nagar",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "4-screen compact multiplex",
+    "screens": [
+      {
+        "id": "v-cinemas-tcpalya-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "v-cinemas-tcpalya-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "v-cinemas-tcpalya-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "v-cinemas-tcpalya-s4",
+        "name": "Screen 4",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "venkateshwara-krpuram",
+    "name": "Venkateshwara Theatre",
+    "area": "KR Puram",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "venkateshwara-krpuram-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "vijayalakshmi-garudacharpalya",
+    "name": "Vijayalakshmi Theatre",
+    "area": "Garudacharpalya",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "vijayalakshmi-garudacharpalya-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "pvr-superplex-forum-kanakapura",
+    "name": "PVR Superplex",
+    "area": "Forum Mall, Kanakapura Road (Konanakunte Cross)",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "12-screen Superplex (ICE, 4DX, P[XL])",
+    "screens": [
+      {
+        "id": "pvr-superplex-forum-kanakapura-s1",
+        "name": "Screen 1",
+        "format": "ICE"
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s2",
+        "name": "Screen 2",
+        "format": "4DX"
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s3",
+        "name": "Screen 3",
+        "format": "P[XL]"
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s9",
+        "name": "Screen 9",
+        "format": ""
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s10",
+        "name": "Screen 10",
+        "format": ""
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s11",
+        "name": "Screen 11",
+        "format": "Luxe"
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s12",
+        "name": "Screen 12",
+        "format": "Luxe"
+      }
+    ]
+  },
+  {
+    "id": "pvr-orion-malleshwaram",
+    "name": "PVR",
+    "area": "Orion Mall, Malleshwaram West",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "8 screens (includes ECX & Gold Class)",
+    "screens": [
+      {
+        "id": "pvr-orion-malleshwaram-s1",
+        "name": "Screen 1",
+        "format": "ECX"
+      },
+      {
+        "id": "pvr-orion-malleshwaram-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-malleshwaram-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-malleshwaram-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-malleshwaram-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-malleshwaram-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-malleshwaram-s7",
+        "name": "Screen 7",
+        "format": "Gold Class"
+      },
+      {
+        "id": "pvr-orion-malleshwaram-s8",
+        "name": "Screen 8",
+        "format": "Gold Class"
+      }
+    ]
+  },
+  {
+    "id": "pvr-nexus-koramangala",
+    "name": "PVR",
+    "area": "Nexus Mall (formerly Forum), Koramangala",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "11 screens (IMAX, 4DX, Playhouse, Gold)",
+    "screens": [
+      {
+        "id": "pvr-nexus-koramangala-s1",
+        "name": "Screen 1",
+        "format": "IMAX"
+      },
+      {
+        "id": "pvr-nexus-koramangala-s2",
+        "name": "Screen 2",
+        "format": "4DX"
+      },
+      {
+        "id": "pvr-nexus-koramangala-s3",
+        "name": "Screen 3",
+        "format": "Playhouse"
+      },
+      {
+        "id": "pvr-nexus-koramangala-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-nexus-koramangala-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-nexus-koramangala-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-nexus-koramangala-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "pvr-nexus-koramangala-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "pvr-nexus-koramangala-s9",
+        "name": "Screen 9",
+        "format": ""
+      },
+      {
+        "id": "pvr-nexus-koramangala-s10",
+        "name": "Screen 10",
+        "format": "Gold Class"
+      },
+      {
+        "id": "pvr-nexus-koramangala-s11",
+        "name": "Screen 11",
+        "format": "Gold Class"
+      }
+    ]
+  },
+  {
+    "id": "pvr-vega-city-bannerghatta",
+    "name": "PVR",
+    "area": "Vega City Mall, Bannerghatta Road (JP Nagar)",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "12 screens (IMAX & premium formats)",
+    "screens": [
+      {
+        "id": "pvr-vega-city-bannerghatta-s1",
+        "name": "Screen 1",
+        "format": "IMAX"
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s2",
+        "name": "Screen 2",
+        "format": "4DX"
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s9",
+        "name": "Screen 9",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s10",
+        "name": "Screen 10",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s11",
+        "name": "Screen 11",
+        "format": "Gold Class"
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s12",
+        "name": "Screen 12",
+        "format": "Gold Class"
+      }
+    ]
+  },
+  {
+    "id": "pvr-phoenix-whitefield",
+    "name": "PVR",
+    "area": "Phoenix Marketcity, Whitefield (Mahadevapura)",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "5 screens",
+    "screens": [
+      {
+        "id": "pvr-phoenix-whitefield-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "pvr-phoenix-whitefield-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-phoenix-whitefield-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-phoenix-whitefield-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-phoenix-whitefield-s5",
+        "name": "Screen 5",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pvr-vr-bengaluru",
+    "name": "PVR",
+    "area": "VR Bengaluru, Whitefield Road",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "9 screens (IMAX & Gold Class)",
+    "screens": [
+      {
+        "id": "pvr-vr-bengaluru-s1",
+        "name": "Screen 1",
+        "format": "IMAX"
+      },
+      {
+        "id": "pvr-vr-bengaluru-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-vr-bengaluru-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-vr-bengaluru-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-vr-bengaluru-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-vr-bengaluru-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-vr-bengaluru-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "pvr-vr-bengaluru-s8",
+        "name": "Screen 8",
+        "format": "Gold Class"
+      },
+      {
+        "id": "pvr-vr-bengaluru-s9",
+        "name": "Screen 9",
+        "format": "Gold Class"
+      }
+    ]
+  },
+  {
+    "id": "pvr-soul-space-bellandur",
+    "name": "PVR",
+    "area": "Soul Space Spirit Central Mall, Bellandur",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "7 screens (laser projection & 4DX)",
+    "screens": [
+      {
+        "id": "pvr-soul-space-bellandur-s1",
+        "name": "Screen 1",
+        "format": "4DX"
+      },
+      {
+        "id": "pvr-soul-space-bellandur-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-soul-space-bellandur-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-soul-space-bellandur-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-soul-space-bellandur-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-soul-space-bellandur-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-soul-space-bellandur-s7",
+        "name": "Screen 7",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pvr-bhartiya-thanisandra",
+    "name": "PVR",
+    "area": "Bhartiya Mall of Bengaluru, Thanisandra",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "7 screens (P[XL] & 4DX)",
+    "screens": [
+      {
+        "id": "pvr-bhartiya-thanisandra-s1",
+        "name": "Screen 1",
+        "format": "P[XL]"
+      },
+      {
+        "id": "pvr-bhartiya-thanisandra-s2",
+        "name": "Screen 2",
+        "format": "4DX"
+      },
+      {
+        "id": "pvr-bhartiya-thanisandra-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-bhartiya-thanisandra-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-bhartiya-thanisandra-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-bhartiya-thanisandra-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-bhartiya-thanisandra-s7",
+        "name": "Screen 7",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pvr-elements-nagavara",
+    "name": "PVR",
+    "area": "MSR Elements Regalia Mall, Nagavara",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "7 screens",
+    "screens": [
+      {
+        "id": "pvr-elements-nagavara-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "pvr-elements-nagavara-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-elements-nagavara-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-elements-nagavara-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-elements-nagavara-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-elements-nagavara-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-elements-nagavara-s7",
+        "name": "Screen 7",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pvr-orion-uptown-omr",
+    "name": "PVR",
+    "area": "Orion Uptown Mall, Old Madras Road",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "5 screens",
+    "screens": [
+      {
+        "id": "pvr-orion-uptown-omr-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-uptown-omr-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-uptown-omr-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-uptown-omr-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-uptown-omr-s5",
+        "name": "Screen 5",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pvr-global-mysore-road",
+    "name": "PVR",
+    "area": "Global Mall, Mysore Road (Nayandahalli)",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "7 screens (includes 4DX)",
+    "screens": [
+      {
+        "id": "pvr-global-mysore-road-s1",
+        "name": "Screen 1",
+        "format": "4DX"
+      },
+      {
+        "id": "pvr-global-mysore-road-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-global-mysore-road-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-global-mysore-road-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-global-mysore-road-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-global-mysore-road-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-global-mysore-road-s7",
+        "name": "Screen 7",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pvr-gt-world-magadi",
+    "name": "PVR",
+    "area": "GT World Mall, Magadi Road",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "5 screens",
+    "screens": [
+      {
+        "id": "pvr-gt-world-magadi-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "pvr-gt-world-magadi-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-gt-world-magadi-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-gt-world-magadi-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-gt-world-magadi-s5",
+        "name": "Screen 5",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "inox-megaplex-mall-of-asia",
+    "name": "INOX Megaplex",
+    "area": "Mall of Asia, Byatarayanapura (Yelahanka)",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "14-screen Megaplex (MX4D, ScreenX, Insignia)",
+    "screens": [
+      {
+        "id": "inox-megaplex-mall-of-asia-s1",
+        "name": "Screen 1",
+        "format": "MX4D"
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s2",
+        "name": "Screen 2",
+        "format": "ScreenX"
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s3",
+        "name": "Screen 3",
+        "format": "ICE"
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s9",
+        "name": "Screen 9",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s10",
+        "name": "Screen 10",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s11",
+        "name": "Screen 11",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s12",
+        "name": "Screen 12",
+        "format": "Insignia"
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s13",
+        "name": "Screen 13",
+        "format": "Insignia"
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s14",
+        "name": "Screen 14",
+        "format": "Insignia"
+      }
+    ]
+  },
+  {
+    "id": "inox-mantri-square",
+    "name": "INOX",
+    "area": "Mantri Square Mall, Malleshwaram",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "6 screens (includes IMAX)",
+    "screens": [
+      {
+        "id": "inox-mantri-square-s1",
+        "name": "Screen 1",
+        "format": "IMAX"
+      },
+      {
+        "id": "inox-mantri-square-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "inox-mantri-square-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "inox-mantri-square-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "inox-mantri-square-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "inox-mantri-square-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "inox-galleria-yelahanka",
+    "name": "INOX",
+    "area": "Galleria Mall, Yelahanka",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "6 screens",
+    "screens": [
+      {
+        "id": "inox-galleria-yelahanka-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "inox-galleria-yelahanka-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "inox-galleria-yelahanka-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "inox-galleria-yelahanka-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "inox-galleria-yelahanka-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "inox-galleria-yelahanka-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "inox-m5-ecity",
+    "name": "INOX",
+    "area": "M5 Ecity Mall, Electronic City Phase II",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "8 screens (BigPix, Onyx LED & luxury dine-in)",
+    "screens": [
+      {
+        "id": "inox-m5-ecity-s1",
+        "name": "Screen 1",
+        "format": "BigPix"
+      },
+      {
+        "id": "inox-m5-ecity-s2",
+        "name": "Screen 2",
+        "format": "Onyx LED"
+      },
+      {
+        "id": "inox-m5-ecity-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "inox-m5-ecity-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "inox-m5-ecity-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "inox-m5-ecity-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "inox-m5-ecity-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "inox-m5-ecity-s8",
+        "name": "Screen 8",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "cinepolis-nexus-shantiniketan",
+    "name": "Cinépolis",
+    "area": "Nexus Shantiniketan Mall, Whitefield",
+    "category": "multiplex",
+    "group": "Cinépolis",
+    "note": "10 screens (IMAX, 4DX, Junior)",
+    "screens": [
+      {
+        "id": "cinepolis-nexus-shantiniketan-s1",
+        "name": "Screen 1",
+        "format": "IMAX"
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s2",
+        "name": "Screen 2",
+        "format": "4DX"
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s3",
+        "name": "Screen 3",
+        "format": "Junior"
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s9",
+        "name": "Screen 9",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s10",
+        "name": "Screen 10",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "cinepolis-royal-meenakshi",
+    "name": "Cinépolis",
+    "area": "Royal Meenakshi Mall, Bannerghatta Road",
+    "category": "multiplex",
+    "group": "Cinépolis",
+    "note": "7 screens",
+    "screens": [
+      {
+        "id": "cinepolis-royal-meenakshi-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-royal-meenakshi-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-royal-meenakshi-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-royal-meenakshi-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-royal-meenakshi-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-royal-meenakshi-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-royal-meenakshi-s7",
+        "name": "Screen 7",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "cinepolis-lulu-rajajinagar",
+    "name": "Cinépolis",
+    "area": "Lulu Mall, Rajajinagar",
+    "category": "multiplex",
+    "group": "Cinépolis",
+    "note": "11 screens (Macro XE & VIP)",
+    "screens": [
+      {
+        "id": "cinepolis-lulu-rajajinagar-s1",
+        "name": "Screen 1",
+        "format": "Macro XE"
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s9",
+        "name": "Screen 9",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s10",
+        "name": "Screen 10",
+        "format": "VIP"
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s11",
+        "name": "Screen 11",
+        "format": "VIP"
+      }
+    ]
+  },
+  {
+    "id": "cinepolis-orion-avenue",
+    "name": "Cinépolis",
+    "area": "Orion Avenue Mall, Banaswadi",
+    "category": "multiplex",
+    "group": "Cinépolis",
+    "note": "5 screens",
+    "screens": [
+      {
+        "id": "cinepolis-orion-avenue-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-orion-avenue-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-orion-avenue-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-orion-avenue-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-orion-avenue-s5",
+        "name": "Screen 5",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "cinepolis-sjr-central",
+    "name": "Cinépolis",
+    "area": "SJR / Central areas",
+    "category": "multiplex",
+    "group": "Cinépolis",
+    "note": "5 screens",
+    "screens": [
+      {
+        "id": "cinepolis-sjr-central-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-sjr-central-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-sjr-central-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-sjr-central-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-sjr-central-s5",
+        "name": "Screen 5",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "amb-cinemas-kapali",
+    "name": "AMB Cinemas",
+    "area": "Kapali, Gandhinagar",
+    "category": "multiplex",
+    "group": "Other Multiplexes",
+    "note": "9 screens (Dolby Vision & Atmos)",
+    "screens": [
+      {
+        "id": "amb-cinemas-kapali-s1",
+        "name": "Screen 1",
+        "format": "Dolby Cinema"
+      },
+      {
+        "id": "amb-cinemas-kapali-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "amb-cinemas-kapali-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "amb-cinemas-kapali-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "amb-cinemas-kapali-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "amb-cinemas-kapali-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "amb-cinemas-kapali-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "amb-cinemas-kapali-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "amb-cinemas-kapali-s9",
+        "name": "Screen 9",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "cinephile-pnr-felicity",
+    "name": "Cinephile",
+    "area": "PNR Felicity Mall, Haralur Road (HSR Layout)",
+    "category": "multiplex",
+    "group": "Other Multiplexes",
+    "note": "4 screens",
+    "screens": [
+      {
+        "id": "cinephile-pnr-felicity-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "cinephile-pnr-felicity-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "cinephile-pnr-felicity-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "cinephile-pnr-felicity-s4",
+        "name": "Screen 4",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "gopalan-grand-mall",
+    "name": "Gopalan Grand Mall Cinemas",
+    "area": "Old Madras Road (Nagavarapalya)",
+    "category": "multiplex",
+    "group": "Other Multiplexes",
+    "note": "5 screens",
+    "screens": [
+      {
+        "id": "gopalan-grand-mall-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "gopalan-grand-mall-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "gopalan-grand-mall-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "gopalan-grand-mall-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "gopalan-grand-mall-s5",
+        "name": "Screen 5",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "miraj-tgn-lotus-elite",
+    "name": "Miraj Cinemas",
+    "area": "TGN Lotus Elite, Sunkadakatte",
+    "category": "multiplex",
+    "group": "Other Multiplexes",
+    "note": "6 screens",
+    "screens": [
+      {
+        "id": "miraj-tgn-lotus-elite-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "miraj-tgn-lotus-elite-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "miraj-tgn-lotus-elite-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "miraj-tgn-lotus-elite-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "miraj-tgn-lotus-elite-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "miraj-tgn-lotus-elite-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ]
+  }
+]

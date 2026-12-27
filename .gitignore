@@ -1,0 +1,11 @@
+# Secrets & signing files (never commit)
+flutter_beng/.env
+flutter_beng/android/app/google-services.json
+flutter_beng/ios/Runner/GoogleService-Info.plist
+flutter_beng/lib/firebase_options.dart
+flutter_beng/android/key.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+.DS_Store

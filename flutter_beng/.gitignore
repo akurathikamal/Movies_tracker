@@ -1,0 +1,25 @@
+# Local secrets / environment configuration (NEVER push to GitHub)
+.env
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+android/key.properties
+*.jks
+*.keystore
+
+# Compiled APKs & Flutter / Dart build artifacts
+*.apk
+*.aab
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+coverage/
+*.iml
+.idea/
+.vscode/
+.DS_Store
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh

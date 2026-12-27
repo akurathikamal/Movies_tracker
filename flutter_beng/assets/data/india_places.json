@@ -1,0 +1,7045 @@
+[
+  {
+    "id": "abhinay-gandhinagar",
+    "name": "Abhinay Theatre",
+    "area": "BVK Iyengar Road, Gandhinagar",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "abhinay-gandhinagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "anupama-gandhinagar",
+    "name": "Anupama Theatre",
+    "area": "Gandhinagar",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "anupama-gandhinagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "bhumika-gandhinagar",
+    "name": "Bhumika Digital",
+    "area": "Gandhinagar",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "bhumika-gandhinagar-s1",
+        "name": "Main Screen",
+        "format": "Digital"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "narthaki-sapna-gandhinagar",
+    "name": "Narthaki & Sapna",
+    "area": "Gandhinagar",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "Twin single-screen setup",
+    "screens": [
+      {
+        "id": "narthaki-sapna-gandhinagar-s1",
+        "name": "Narthaki (Screen 1)",
+        "format": "Twin Hall"
+      },
+      {
+        "id": "narthaki-sapna-gandhinagar-s2",
+        "name": "Sapna (Screen 2)",
+        "format": "Twin Hall"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "santosh-gandhinagar",
+    "name": "Santosh Theatre",
+    "area": "Kempegowda Road, Gandhinagar",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "santosh-gandhinagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "swagath-poornima-jc",
+    "name": "Swagath Poornima",
+    "area": "JC Road",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "swagath-poornima-jc-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "swagath-shankarnag-mg",
+    "name": "Swagath ShankarNag",
+    "area": "MG Road",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "swagath-shankarnag-mg-s1",
+        "name": "Main Screen",
+        "format": "Samsung Onyx LED"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "triveni-gandhinagar",
+    "name": "Triveni Theatre",
+    "area": "Kempegowda Road, Gandhinagar",
+    "category": "single",
+    "group": "Central Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "triveni-gandhinagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "balaji-tavarekere",
+    "name": "Balaji Theatre",
+    "area": "Tavarekere",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "balaji-tavarekere-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "brundha-hongasandra",
+    "name": "Brundha 4K Atmos Cinema",
+    "area": "Hongasandra / Devarachikkanahalli Main Road",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "brundha-hongasandra-s1",
+        "name": "Main Screen",
+        "format": "4K Dolby Atmos"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "chandrodaya-vidyapeeta",
+    "name": "Chandrodaya Cinemas",
+    "area": "Vidyapeeta Circle",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "chandrodaya-vidyapeeta-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "kamakya-banashankari",
+    "name": "Kamakya Theatre",
+    "area": "Banashankari",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "kamakya-banashankari-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "lakshmi-tavarekere",
+    "name": "Lakshmi Theatre",
+    "area": "Tavarekere",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "lakshmi-tavarekere-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "manasa-konanakunte",
+    "name": "Manasa Theatre",
+    "area": "Konanakunte",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "manasa-konanakunte-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sandhya-madiwala",
+    "name": "Sandhya Cinema",
+    "area": "Madiwala / BTM Layout 1st Stage",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sandhya-madiwala-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "siddalingeshwara-jpnagar",
+    "name": "Siddalingeshwara Theatre",
+    "area": "JP Nagar",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "siddalingeshwara-jpnagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "siddeshwara-jpnagar",
+    "name": "Siddeshwara Theatre",
+    "area": "JP Nagar",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "siddeshwara-jpnagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sri-krishna-bommanahalli",
+    "name": "Sri Krishna Theatre",
+    "area": "Bommanahalli",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-krishna-bommanahalli-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sri-lakshmi-gottigere",
+    "name": "Sri Lakshmi Theatre",
+    "area": "Gottigere",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-lakshmi-gottigere-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sri-renuka-prasanna-jpnagar",
+    "name": "Sri Renuka Prasanna Theatre",
+    "area": "JP Nagar",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-renuka-prasanna-jpnagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sri-srinivasa-padmanabhanagar",
+    "name": "Sri Srinivasa Theatre",
+    "area": "Padmanabhanagar",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-srinivasa-padmanabhanagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sri-venkateshwara-girinagar",
+    "name": "Sri Venkateshwara Digital",
+    "area": "Girinagar",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-venkateshwara-girinagar-s1",
+        "name": "Main Screen",
+        "format": "Digital"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "srinivasa-sgpalya",
+    "name": "Srinivasa Cinema",
+    "area": "SG Palya",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "srinivasa-sgpalya-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "urvashi-lalbagh",
+    "name": "Urvashi Theatre",
+    "area": "Lalbagh Road",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "urvashi-lalbagh-s1",
+        "name": "Main Screen",
+        "format": "4K Dolby Atmos"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "vaishnavi-vaibhavi-uttarahalli",
+    "name": "Vaishnavi & Vaibhavi Cinemas",
+    "area": "Uttarahalli",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "Dual-screen independent cinema",
+    "screens": [
+      {
+        "id": "vaishnavi-vaibhavi-uttarahalli-s1",
+        "name": "Vaishnavi (Screen 1)",
+        "format": "Twin Hall"
+      },
+      {
+        "id": "vaishnavi-vaibhavi-uttarahalli-s2",
+        "name": "Vaibhavi (Screen 2)",
+        "format": "Twin Hall"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "vinayaka-harinagar",
+    "name": "Vinayaka Cinemas",
+    "area": "Harinagar",
+    "category": "single",
+    "group": "South Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "vinayaka-harinagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "aanjana-magadi",
+    "name": "Aanjana Chitra Mandira",
+    "area": "Magadi Road",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "aanjana-magadi-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "akash-laggere",
+    "name": "Akash Cinemas",
+    "area": "Laggere",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "akash-laggere-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "aruna-srirampuram",
+    "name": "Aruna Theatre",
+    "area": "Srirampuram",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "aruna-srirampuram-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "maruthi-rajgopalnagar",
+    "name": "Maruthi Cinemas",
+    "area": "Rajgopalnagar",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "maruthi-rajgopalnagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "mohan-sunkadakatte",
+    "name": "Mohan Cinema",
+    "area": "Sunkadakatte",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "mohan-sunkadakatte-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "navrang-rajajinagar",
+    "name": "Navrang Theatre",
+    "area": "Rajajinagar",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "navrang-rajajinagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "prasanna-magadi",
+    "name": "Prasanna Digital",
+    "area": "Magadi Road",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "prasanna-magadi-s1",
+        "name": "Main Screen",
+        "format": "Digital"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "robin-kengeri",
+    "name": "Robin Theater",
+    "area": "Kengeri Upanagara",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "robin-kengeri-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sampige-malleshwaram",
+    "name": "Sampige Digital",
+    "area": "Malleshwaram",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sampige-malleshwaram-s1",
+        "name": "Main Screen",
+        "format": "Digital"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sri-vajreshwari-ullal",
+    "name": "Sri Vajreshwari Cinemas",
+    "area": "Ullal",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-vajreshwari-ullal-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "veerabhadreshwara-kamalanagar",
+    "name": "Veerabhadreshwara Theatre",
+    "area": "Kamalanagar",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "veerabhadreshwara-kamalanagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "veeresh-magadi",
+    "name": "Veeresh Cinemas",
+    "area": "Magadi Road",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "Twin-screen setup near Toll Gate",
+    "screens": [
+      {
+        "id": "veeresh-magadi-s1",
+        "name": "Screen 1",
+        "format": "Main Hall"
+      },
+      {
+        "id": "veeresh-magadi-s2",
+        "name": "Screen 2",
+        "format": "Twin Hall"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "victory-kamakshipalya",
+    "name": "Victory Cinema",
+    "area": "Kamakshipalya (Magadi Road)",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "victory-kamakshipalya-s1",
+        "name": "Main Screen",
+        "format": "4K Laser Dolby Atmos"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "vr-mallathahalli",
+    "name": "VR Cinemas",
+    "area": "Mallathahalli",
+    "category": "single",
+    "group": "West Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "vr-mallathahalli-s1",
+        "name": "Main Screen",
+        "format": "4K 7.1 Atmos"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "ashoka-chikkabanavara",
+    "name": "Ashoka Cinemas",
+    "area": "Chikkabanavara",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "ashoka-chikkabanavara-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "bharathi-peenya",
+    "name": "Bharathi Theatre",
+    "area": "Peenya",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "bharathi-peenya-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "ganesh-yelahanka",
+    "name": "Ganesh Theatre",
+    "area": "Yelahanka",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "ganesh-yelahanka-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "goverdhan-yeshwantpur",
+    "name": "Goverdhan Theatre",
+    "area": "Yeshwantpur",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "goverdhan-yeshwantpur-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "murali-mathikere",
+    "name": "Murali Cinemas (Gokula)",
+    "area": "Mathikere",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "murali-mathikere-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "prakash-yelahanka",
+    "name": "Prakash Theatre",
+    "area": "Yelahanka",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "prakash-yelahanka-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "rockline-dasarahalli",
+    "name": "Rockline Cinemas",
+    "area": "T. Dasarahalli / Jalahalli Cross",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "4-screen mini-plex at Rockline Mall",
+    "screens": [
+      {
+        "id": "rockline-dasarahalli-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "rockline-dasarahalli-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "rockline-dasarahalli-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "rockline-dasarahalli-s4",
+        "name": "Screen 4",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sln-hesaraghatta",
+    "name": "SLN Theatre",
+    "area": "Hesaraghatta",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sln-hesaraghatta-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sri-radhakrishna-rtnagar",
+    "name": "Sri Radhakrishna Theatre",
+    "area": "RT Nagar",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-radhakrishna-rtnagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sri-rajmurali-sahakarnagar",
+    "name": "Sri Rajmurali Theatre",
+    "area": "Sahakar Nagar / Kodigehalli",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-rajmurali-sahakarnagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "vaibhav-sanjaynagar",
+    "name": "Vaibhav Digital",
+    "area": "Sanjaynagar",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "vaibhav-sanjaynagar-s1",
+        "name": "Main Screen",
+        "format": "Digital"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "vainidhi-singapura",
+    "name": "Vainidhi Cinemas",
+    "area": "Singapura",
+    "category": "single",
+    "group": "North Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "vainidhi-singapura-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "amruth-lingarajapuram",
+    "name": "Amruth Digital",
+    "area": "Lingarajapuram",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "amruth-lingarajapuram-s1",
+        "name": "Main Screen",
+        "format": "Digital"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "kino-seegehalli",
+    "name": "Kino Cinemas",
+    "area": "Seegehalli, Kadugodi",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "kino-seegehalli-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "mukunda-msnagar",
+    "name": "Mukunda Theatre",
+    "area": "MS Nagar",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "mukunda-msnagar-s1",
+        "name": "Main Screen",
+        "format": "4K Dolby Atmos"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "pushpanjali-bnarayanapura",
+    "name": "Pushpanjali Theatre",
+    "area": "B. Narayanapura",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "pushpanjali-bnarayanapura-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "ravi-ejipura",
+    "name": "Ravi Digital",
+    "area": "Ejipura",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "ravi-ejipura-s1",
+        "name": "Main Screen",
+        "format": "Digital"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sri-balaji-viveknagar",
+    "name": "Sri Balaji",
+    "area": "Viveknagar",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-balaji-viveknagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sri-lakshmi-ramamurthynagar",
+    "name": "Sri Lakshmi Theatre",
+    "area": "Ramamurthy Nagar",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-lakshmi-ramamurthynagar-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sri-thirumala-agara",
+    "name": "Sri Thirumala Theatre",
+    "area": "Agara",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-thirumala-agara-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sri-vinayaka-djhalli",
+    "name": "Sri Vinayaka",
+    "area": "DJ Halli",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-vinayaka-djhalli-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sri-vinayaka-varthur",
+    "name": "Sri Vinayaka Cinemas",
+    "area": "Varthur",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-vinayaka-varthur-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "sri-vinayaka-marathahalli",
+    "name": "Sri Vinayaka Theatre (Cineluxe)",
+    "area": "Marathahalli",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "sri-vinayaka-marathahalli-s1",
+        "name": "Main Screen",
+        "format": "4K RGB Laser Atmos"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "v-cinemas-tcpalya",
+    "name": "V Cinemas",
+    "area": "TC Palya Main Road, Ramamurthy Nagar",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "4-screen compact multiplex",
+    "screens": [
+      {
+        "id": "v-cinemas-tcpalya-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "v-cinemas-tcpalya-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "v-cinemas-tcpalya-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "v-cinemas-tcpalya-s4",
+        "name": "Screen 4",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "venkateshwara-krpuram",
+    "name": "Venkateshwara Theatre",
+    "area": "KR Puram",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "venkateshwara-krpuram-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "vijayalakshmi-garudacharpalya",
+    "name": "Vijayalakshmi Theatre",
+    "area": "Garudacharpalya",
+    "category": "single",
+    "group": "East Bengaluru",
+    "note": "",
+    "screens": [
+      {
+        "id": "vijayalakshmi-garudacharpalya-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "pvr-superplex-forum-kanakapura",
+    "name": "PVR Superplex",
+    "area": "Forum Mall, Kanakapura Road (Konanakunte Cross)",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "12-screen Superplex (ICE, 4DX, P[XL])",
+    "screens": [
+      {
+        "id": "pvr-superplex-forum-kanakapura-s1",
+        "name": "Screen 1",
+        "format": "ICE"
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s2",
+        "name": "Screen 2",
+        "format": "4DX"
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s3",
+        "name": "Screen 3",
+        "format": "P[XL]"
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s9",
+        "name": "Screen 9",
+        "format": ""
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s10",
+        "name": "Screen 10",
+        "format": ""
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s11",
+        "name": "Screen 11",
+        "format": "Luxe"
+      },
+      {
+        "id": "pvr-superplex-forum-kanakapura-s12",
+        "name": "Screen 12",
+        "format": "Luxe"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "pvr-orion-malleshwaram",
+    "name": "PVR",
+    "area": "Orion Mall, Malleshwaram West",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "8 screens (includes ECX & Gold Class)",
+    "screens": [
+      {
+        "id": "pvr-orion-malleshwaram-s1",
+        "name": "Screen 1",
+        "format": "ECX"
+      },
+      {
+        "id": "pvr-orion-malleshwaram-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-malleshwaram-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-malleshwaram-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-malleshwaram-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-malleshwaram-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-malleshwaram-s7",
+        "name": "Screen 7",
+        "format": "Gold Class"
+      },
+      {
+        "id": "pvr-orion-malleshwaram-s8",
+        "name": "Screen 8",
+        "format": "Gold Class"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "pvr-nexus-koramangala",
+    "name": "PVR",
+    "area": "Nexus Mall (formerly Forum), Koramangala",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "11 screens (IMAX, 4DX, Playhouse, Gold)",
+    "screens": [
+      {
+        "id": "pvr-nexus-koramangala-s1",
+        "name": "Screen 1",
+        "format": "IMAX"
+      },
+      {
+        "id": "pvr-nexus-koramangala-s2",
+        "name": "Screen 2",
+        "format": "4DX"
+      },
+      {
+        "id": "pvr-nexus-koramangala-s3",
+        "name": "Screen 3",
+        "format": "Playhouse"
+      },
+      {
+        "id": "pvr-nexus-koramangala-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-nexus-koramangala-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-nexus-koramangala-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-nexus-koramangala-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "pvr-nexus-koramangala-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "pvr-nexus-koramangala-s9",
+        "name": "Screen 9",
+        "format": ""
+      },
+      {
+        "id": "pvr-nexus-koramangala-s10",
+        "name": "Screen 10",
+        "format": "Gold Class"
+      },
+      {
+        "id": "pvr-nexus-koramangala-s11",
+        "name": "Screen 11",
+        "format": "Gold Class"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "pvr-vega-city-bannerghatta",
+    "name": "PVR",
+    "area": "Vega City Mall, Bannerghatta Road (JP Nagar)",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "12 screens (IMAX & premium formats)",
+    "screens": [
+      {
+        "id": "pvr-vega-city-bannerghatta-s1",
+        "name": "Screen 1",
+        "format": "IMAX"
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s2",
+        "name": "Screen 2",
+        "format": "4DX"
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s9",
+        "name": "Screen 9",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s10",
+        "name": "Screen 10",
+        "format": ""
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s11",
+        "name": "Screen 11",
+        "format": "Gold Class"
+      },
+      {
+        "id": "pvr-vega-city-bannerghatta-s12",
+        "name": "Screen 12",
+        "format": "Gold Class"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "pvr-phoenix-whitefield",
+    "name": "PVR",
+    "area": "Phoenix Marketcity, Whitefield (Mahadevapura)",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "5 screens",
+    "screens": [
+      {
+        "id": "pvr-phoenix-whitefield-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "pvr-phoenix-whitefield-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-phoenix-whitefield-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-phoenix-whitefield-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-phoenix-whitefield-s5",
+        "name": "Screen 5",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "pvr-vr-bengaluru",
+    "name": "PVR",
+    "area": "VR Bengaluru, Whitefield Road",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "9 screens (IMAX & Gold Class)",
+    "screens": [
+      {
+        "id": "pvr-vr-bengaluru-s1",
+        "name": "Screen 1",
+        "format": "IMAX"
+      },
+      {
+        "id": "pvr-vr-bengaluru-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-vr-bengaluru-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-vr-bengaluru-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-vr-bengaluru-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-vr-bengaluru-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-vr-bengaluru-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "pvr-vr-bengaluru-s8",
+        "name": "Screen 8",
+        "format": "Gold Class"
+      },
+      {
+        "id": "pvr-vr-bengaluru-s9",
+        "name": "Screen 9",
+        "format": "Gold Class"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "pvr-soul-space-bellandur",
+    "name": "PVR",
+    "area": "Soul Space Spirit Central Mall, Bellandur",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "7 screens (laser projection & 4DX)",
+    "screens": [
+      {
+        "id": "pvr-soul-space-bellandur-s1",
+        "name": "Screen 1",
+        "format": "4DX"
+      },
+      {
+        "id": "pvr-soul-space-bellandur-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-soul-space-bellandur-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-soul-space-bellandur-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-soul-space-bellandur-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-soul-space-bellandur-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-soul-space-bellandur-s7",
+        "name": "Screen 7",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "pvr-bhartiya-thanisandra",
+    "name": "PVR",
+    "area": "Bhartiya Mall of Bengaluru, Thanisandra",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "7 screens (P[XL] & 4DX)",
+    "screens": [
+      {
+        "id": "pvr-bhartiya-thanisandra-s1",
+        "name": "Screen 1",
+        "format": "P[XL]"
+      },
+      {
+        "id": "pvr-bhartiya-thanisandra-s2",
+        "name": "Screen 2",
+        "format": "4DX"
+      },
+      {
+        "id": "pvr-bhartiya-thanisandra-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-bhartiya-thanisandra-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-bhartiya-thanisandra-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-bhartiya-thanisandra-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-bhartiya-thanisandra-s7",
+        "name": "Screen 7",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "pvr-elements-nagavara",
+    "name": "PVR",
+    "area": "MSR Elements Regalia Mall, Nagavara",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "7 screens",
+    "screens": [
+      {
+        "id": "pvr-elements-nagavara-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "pvr-elements-nagavara-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-elements-nagavara-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-elements-nagavara-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-elements-nagavara-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-elements-nagavara-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-elements-nagavara-s7",
+        "name": "Screen 7",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "pvr-orion-uptown-omr",
+    "name": "PVR",
+    "area": "Orion Uptown Mall, Old Madras Road",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "5 screens",
+    "screens": [
+      {
+        "id": "pvr-orion-uptown-omr-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-uptown-omr-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-uptown-omr-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-uptown-omr-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-orion-uptown-omr-s5",
+        "name": "Screen 5",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "pvr-global-mysore-road",
+    "name": "PVR",
+    "area": "Global Mall, Mysore Road (Nayandahalli)",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "7 screens (includes 4DX)",
+    "screens": [
+      {
+        "id": "pvr-global-mysore-road-s1",
+        "name": "Screen 1",
+        "format": "4DX"
+      },
+      {
+        "id": "pvr-global-mysore-road-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-global-mysore-road-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-global-mysore-road-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-global-mysore-road-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pvr-global-mysore-road-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "pvr-global-mysore-road-s7",
+        "name": "Screen 7",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "pvr-gt-world-magadi",
+    "name": "PVR",
+    "area": "GT World Mall, Magadi Road",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "5 screens",
+    "screens": [
+      {
+        "id": "pvr-gt-world-magadi-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "pvr-gt-world-magadi-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pvr-gt-world-magadi-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pvr-gt-world-magadi-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pvr-gt-world-magadi-s5",
+        "name": "Screen 5",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "inox-megaplex-mall-of-asia",
+    "name": "INOX Megaplex",
+    "area": "Mall of Asia, Byatarayanapura (Yelahanka)",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "14-screen Megaplex (MX4D, ScreenX, Insignia)",
+    "screens": [
+      {
+        "id": "inox-megaplex-mall-of-asia-s1",
+        "name": "Screen 1",
+        "format": "MX4D"
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s2",
+        "name": "Screen 2",
+        "format": "ScreenX"
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s3",
+        "name": "Screen 3",
+        "format": "ICE"
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s9",
+        "name": "Screen 9",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s10",
+        "name": "Screen 10",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s11",
+        "name": "Screen 11",
+        "format": ""
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s12",
+        "name": "Screen 12",
+        "format": "Insignia"
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s13",
+        "name": "Screen 13",
+        "format": "Insignia"
+      },
+      {
+        "id": "inox-megaplex-mall-of-asia-s14",
+        "name": "Screen 14",
+        "format": "Insignia"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "inox-mantri-square",
+    "name": "INOX",
+    "area": "Mantri Square Mall, Malleshwaram",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "6 screens (includes IMAX)",
+    "screens": [
+      {
+        "id": "inox-mantri-square-s1",
+        "name": "Screen 1",
+        "format": "IMAX"
+      },
+      {
+        "id": "inox-mantri-square-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "inox-mantri-square-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "inox-mantri-square-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "inox-mantri-square-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "inox-mantri-square-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "inox-galleria-yelahanka",
+    "name": "INOX",
+    "area": "Galleria Mall, Yelahanka",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "6 screens",
+    "screens": [
+      {
+        "id": "inox-galleria-yelahanka-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "inox-galleria-yelahanka-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "inox-galleria-yelahanka-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "inox-galleria-yelahanka-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "inox-galleria-yelahanka-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "inox-galleria-yelahanka-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "inox-m5-ecity",
+    "name": "INOX",
+    "area": "M5 Ecity Mall, Electronic City Phase II",
+    "category": "multiplex",
+    "group": "PVR & INOX",
+    "note": "8 screens (BigPix, Onyx LED & luxury dine-in)",
+    "screens": [
+      {
+        "id": "inox-m5-ecity-s1",
+        "name": "Screen 1",
+        "format": "BigPix"
+      },
+      {
+        "id": "inox-m5-ecity-s2",
+        "name": "Screen 2",
+        "format": "Onyx LED"
+      },
+      {
+        "id": "inox-m5-ecity-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "inox-m5-ecity-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "inox-m5-ecity-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "inox-m5-ecity-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "inox-m5-ecity-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "inox-m5-ecity-s8",
+        "name": "Screen 8",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "cinepolis-nexus-shantiniketan",
+    "name": "Cinépolis",
+    "area": "Nexus Shantiniketan Mall, Whitefield",
+    "category": "multiplex",
+    "group": "Cinépolis",
+    "note": "10 screens (IMAX, 4DX, Junior)",
+    "screens": [
+      {
+        "id": "cinepolis-nexus-shantiniketan-s1",
+        "name": "Screen 1",
+        "format": "IMAX"
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s2",
+        "name": "Screen 2",
+        "format": "4DX"
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s3",
+        "name": "Screen 3",
+        "format": "Junior"
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s9",
+        "name": "Screen 9",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-nexus-shantiniketan-s10",
+        "name": "Screen 10",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "cinepolis-royal-meenakshi",
+    "name": "Cinépolis",
+    "area": "Royal Meenakshi Mall, Bannerghatta Road",
+    "category": "multiplex",
+    "group": "Cinépolis",
+    "note": "7 screens",
+    "screens": [
+      {
+        "id": "cinepolis-royal-meenakshi-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-royal-meenakshi-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-royal-meenakshi-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-royal-meenakshi-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-royal-meenakshi-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-royal-meenakshi-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-royal-meenakshi-s7",
+        "name": "Screen 7",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "cinepolis-lulu-rajajinagar",
+    "name": "Cinépolis",
+    "area": "Lulu Mall, Rajajinagar",
+    "category": "multiplex",
+    "group": "Cinépolis",
+    "note": "11 screens (Macro XE & VIP)",
+    "screens": [
+      {
+        "id": "cinepolis-lulu-rajajinagar-s1",
+        "name": "Screen 1",
+        "format": "Macro XE"
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s9",
+        "name": "Screen 9",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s10",
+        "name": "Screen 10",
+        "format": "VIP"
+      },
+      {
+        "id": "cinepolis-lulu-rajajinagar-s11",
+        "name": "Screen 11",
+        "format": "VIP"
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "cinepolis-orion-avenue",
+    "name": "Cinépolis",
+    "area": "Orion Avenue Mall, Banaswadi",
+    "category": "multiplex",
+    "group": "Cinépolis",
+    "note": "5 screens",
+    "screens": [
+      {
+        "id": "cinepolis-orion-avenue-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-orion-avenue-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-orion-avenue-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-orion-avenue-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-orion-avenue-s5",
+        "name": "Screen 5",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "cinepolis-sjr-central",
+    "name": "Cinépolis",
+    "area": "SJR / Central areas",
+    "category": "multiplex",
+    "group": "Cinépolis",
+    "note": "5 screens",
+    "screens": [
+      {
+        "id": "cinepolis-sjr-central-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-sjr-central-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-sjr-central-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-sjr-central-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "cinepolis-sjr-central-s5",
+        "name": "Screen 5",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "amb-cinemas-kapali",
+    "name": "AMB Cinemas",
+    "area": "Kapali, Gandhinagar",
+    "category": "multiplex",
+    "group": "Other Multiplexes",
+    "note": "9 screens (Dolby Vision & Atmos)",
+    "screens": [
+      {
+        "id": "amb-cinemas-kapali-s1",
+        "name": "Screen 1",
+        "format": "Dolby Cinema"
+      },
+      {
+        "id": "amb-cinemas-kapali-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "amb-cinemas-kapali-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "amb-cinemas-kapali-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "amb-cinemas-kapali-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "amb-cinemas-kapali-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "amb-cinemas-kapali-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "amb-cinemas-kapali-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "amb-cinemas-kapali-s9",
+        "name": "Screen 9",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "cinephile-pnr-felicity",
+    "name": "Cinephile",
+    "area": "PNR Felicity Mall, Haralur Road (HSR Layout)",
+    "category": "multiplex",
+    "group": "Other Multiplexes",
+    "note": "4 screens",
+    "screens": [
+      {
+        "id": "cinephile-pnr-felicity-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "cinephile-pnr-felicity-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "cinephile-pnr-felicity-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "cinephile-pnr-felicity-s4",
+        "name": "Screen 4",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "gopalan-grand-mall",
+    "name": "Gopalan Grand Mall Cinemas",
+    "area": "Old Madras Road (Nagavarapalya)",
+    "category": "multiplex",
+    "group": "Other Multiplexes",
+    "note": "5 screens",
+    "screens": [
+      {
+        "id": "gopalan-grand-mall-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "gopalan-grand-mall-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "gopalan-grand-mall-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "gopalan-grand-mall-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "gopalan-grand-mall-s5",
+        "name": "Screen 5",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "miraj-tgn-lotus-elite",
+    "name": "Miraj Cinemas",
+    "area": "TGN Lotus Elite, Sunkadakatte",
+    "category": "multiplex",
+    "group": "Other Multiplexes",
+    "note": "6 screens",
+    "screens": [
+      {
+        "id": "miraj-tgn-lotus-elite-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "miraj-tgn-lotus-elite-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "miraj-tgn-lotus-elite-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "miraj-tgn-lotus-elite-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "miraj-tgn-lotus-elite-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "miraj-tgn-lotus-elite-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ],
+    "city": "Bengaluru",
+    "placeType": "theatre"
+  },
+  {
+    "id": "bengaluru-temple-iskcon-temple",
+    "name": "ISKCON Temple",
+    "area": "Rajajinagar (Hare Krishna Hill)",
+    "city": "Bengaluru",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Famous hilltop Sri Radha Krishna temple",
+    "screens": [
+      {
+        "id": "bengaluru-temple-iskcon-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-temple-bull-temple-dodda-basavana-gudi",
+    "name": "Bull Temple (Dodda Basavana Gudi)",
+    "area": "Basavanagudi",
+    "city": "Bengaluru",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "16th-century monolithic Nandi statue",
+    "screens": [
+      {
+        "id": "bengaluru-temple-bull-temple-dodda-basavana-gudi-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-temple-dodda-ganapathi-temple",
+    "name": "Dodda Ganapathi Temple",
+    "area": "Basavanagudi",
+    "city": "Bengaluru",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Monolithic Ganesha adjacent to Bull Temple",
+    "screens": [
+      {
+        "id": "bengaluru-temple-dodda-ganapathi-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-temple-gavi-gangadhareshwara-temple",
+    "name": "Gavi Gangadhareshwara Temple",
+    "area": "Gavipuram, Kempegowda Nagar",
+    "city": "Bengaluru",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Ancient rock-cut cave temple",
+    "screens": [
+      {
+        "id": "bengaluru-temple-gavi-gangadhareshwara-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-temple-banashankari-amma-temple",
+    "name": "Banashankari Amma Temple",
+    "area": "Banashankari",
+    "city": "Bengaluru",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Historic Shakti temple",
+    "screens": [
+      {
+        "id": "bengaluru-temple-banashankari-amma-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-temple-dharmaraya-swamy-temple",
+    "name": "Dharmaraya Swamy Temple",
+    "area": "Nagarathpet",
+    "city": "Bengaluru",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Home of the historic Bengaluru Karaga",
+    "screens": [
+      {
+        "id": "bengaluru-temple-dharmaraya-swamy-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-temple-shivoham-shiva-temple",
+    "name": "Shivoham Shiva Temple",
+    "area": "Old Airport Road (Murugeshpalya)",
+    "city": "Bengaluru",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "65-ft Shiva statue",
+    "screens": [
+      {
+        "id": "bengaluru-temple-shivoham-shiva-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-temple-halasuru-someshwara-temple",
+    "name": "Halasuru Someshwara Temple",
+    "area": "Ulsoor",
+    "city": "Bengaluru",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Chola-era ornate gopuram temple",
+    "screens": [
+      {
+        "id": "bengaluru-temple-halasuru-someshwara-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-temple-rajarajeshwari-temple",
+    "name": "Rajarajeshwari Temple",
+    "area": "Rajarajeshwari Nagar",
+    "city": "Bengaluru",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Grand Dravidian-style Shakti temple",
+    "screens": [
+      {
+        "id": "bengaluru-temple-rajarajeshwari-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-temple-kadu-malleshwara-temple",
+    "name": "Kadu Malleshwara Temple",
+    "area": "Malleshwaram",
+    "city": "Bengaluru",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "17th-century Shiva temple",
+    "screens": [
+      {
+        "id": "bengaluru-temple-kadu-malleshwara-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-temple-chokkanathaswamy-temple",
+    "name": "Chokkanathaswamy Temple",
+    "area": "Domlur",
+    "city": "Bengaluru",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "One of Bengaluru's oldest Chola temples",
+    "screens": [
+      {
+        "id": "bengaluru-temple-chokkanathaswamy-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-food-vidyarthi-bhavan",
+    "name": "Vidyarthi Bhavan",
+    "area": "Gandhi Bazaar, Basavanagudi",
+    "city": "Bengaluru",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Tiffin & Classics",
+    "note": "Legendary crispy masala dosa since 1943",
+    "screens": [
+      {
+        "id": "bengaluru-food-vidyarthi-bhavan-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-food-ctr-shri-sagar",
+    "name": "CTR (Shri Sagar)",
+    "area": "Malleshwaram 7th Cross",
+    "city": "Bengaluru",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Tiffin & Classics",
+    "note": "Famous benne masala dosa",
+    "screens": [
+      {
+        "id": "bengaluru-food-ctr-shri-sagar-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-food-mtr-mavalli-tiffin-rooms",
+    "name": "MTR (Mavalli Tiffin Rooms)",
+    "area": "Lalbagh Road",
+    "city": "Bengaluru",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Tiffin & Classics",
+    "note": "Heritage South Indian tiffin & meals since 1924",
+    "screens": [
+      {
+        "id": "bengaluru-food-mtr-mavalli-tiffin-rooms-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-food-brahmin-s-coffee-bar",
+    "name": "Brahmin's Coffee Bar",
+    "area": "Shankarapuram",
+    "city": "Bengaluru",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Tiffin & Classics",
+    "note": "Classic idli, vada, chutney & filter coffee",
+    "screens": [
+      {
+        "id": "bengaluru-food-brahmin-s-coffee-bar-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-food-veena-stores",
+    "name": "Veena Stores",
+    "area": "Malleshwaram 15th Cross",
+    "city": "Bengaluru",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Tiffin & Classics",
+    "note": "Beloved idli-vada & khara bath",
+    "screens": [
+      {
+        "id": "bengaluru-food-veena-stores-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-food-the-rameshwaram-cafe",
+    "name": "The Rameshwaram Cafe",
+    "area": "Indiranagar / Brookfield",
+    "city": "Bengaluru",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Tiffin & Classics",
+    "note": "Ghee podi idli & dosa",
+    "screens": [
+      {
+        "id": "bengaluru-food-the-rameshwaram-cafe-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-food-meghana-foods",
+    "name": "Meghana Foods",
+    "area": "Koramangala / Indiranagar",
+    "city": "Bengaluru",
+    "placeType": "food",
+    "category": "food",
+    "group": "Meals, Biryani & Cafes",
+    "note": "Famous Andhra biryani",
+    "screens": [
+      {
+        "id": "bengaluru-food-meghana-foods-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-food-truffles",
+    "name": "Truffles",
+    "area": "Koramangala / St. Marks Road",
+    "city": "Bengaluru",
+    "placeType": "food",
+    "category": "food",
+    "group": "Meals, Biryani & Cafes",
+    "note": "Popular burgers, pastas & desserts",
+    "screens": [
+      {
+        "id": "bengaluru-food-truffles-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-food-toit-brewpub",
+    "name": "Toit Brewpub",
+    "area": "Indiranagar 100 Feet Road",
+    "city": "Bengaluru",
+    "placeType": "food",
+    "category": "food",
+    "group": "Meals, Biryani & Cafes",
+    "note": "Iconic Bengaluru craft brewery",
+    "screens": [
+      {
+        "id": "bengaluru-food-toit-brewpub-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-food-vv-puram-food-street-thindi-beedi",
+    "name": "VV Puram Food Street (Thindi Beedi)",
+    "area": "Visvesvarapuram",
+    "city": "Bengaluru",
+    "placeType": "food",
+    "category": "food",
+    "group": "Street Food & Markets",
+    "note": "Vibrant evening vegetarian street food lane",
+    "screens": [
+      {
+        "id": "bengaluru-food-vv-puram-food-street-thindi-beedi-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-beautiful-lalbagh-botanical-garden",
+    "name": "Lalbagh Botanical Garden",
+    "area": "Mavalli",
+    "city": "Bengaluru",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Parks, Lakes & Heritage",
+    "note": "Historic glass house & 240-acre garden",
+    "screens": [
+      {
+        "id": "bengaluru-beautiful-lalbagh-botanical-garden-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-beautiful-cubbon-park",
+    "name": "Cubbon Park",
+    "area": "MG Road / Central Bengaluru",
+    "city": "Bengaluru",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Parks, Lakes & Heritage",
+    "note": "Lush green lung of the city",
+    "screens": [
+      {
+        "id": "bengaluru-beautiful-cubbon-park-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-beautiful-bangalore-palace",
+    "name": "Bangalore Palace",
+    "area": "Vasanth Nagar",
+    "city": "Bengaluru",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Parks, Lakes & Heritage",
+    "note": "Tudor-style royal palace",
+    "screens": [
+      {
+        "id": "bengaluru-beautiful-bangalore-palace-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-beautiful-vidhana-soudha",
+    "name": "Vidhana Soudha",
+    "area": "Dr. Ambedkar Veedhi",
+    "city": "Bengaluru",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Parks, Lakes & Heritage",
+    "note": "Iconic illuminated legislature building",
+    "screens": [
+      {
+        "id": "bengaluru-beautiful-vidhana-soudha-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-beautiful-ulsoor-lake",
+    "name": "Ulsoor Lake",
+    "area": "Ulsoor",
+    "city": "Bengaluru",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Parks, Lakes & Heritage",
+    "note": "Scenic lake with boating & sunrise views",
+    "screens": [
+      {
+        "id": "bengaluru-beautiful-ulsoor-lake-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-beautiful-sankey-tank",
+    "name": "Sankey Tank",
+    "area": "Sadashivanagar / Malleshwaram",
+    "city": "Bengaluru",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Parks, Lakes & Heritage",
+    "note": "Peaceful lakeside walking track",
+    "screens": [
+      {
+        "id": "bengaluru-beautiful-sankey-tank-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-beautiful-bannerghatta-biological-park",
+    "name": "Bannerghatta Biological Park",
+    "area": "Bannerghatta Road",
+    "city": "Bengaluru",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Nature & Day Trips",
+    "note": "Zoo, safari & butterfly park",
+    "screens": [
+      {
+        "id": "bengaluru-beautiful-bannerghatta-biological-park-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-beautiful-nandi-hills",
+    "name": "Nandi Hills",
+    "area": "Chikkaballapur (60 km)",
+    "city": "Bengaluru",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Nature & Day Trips",
+    "note": "Classic sunrise viewpoint",
+    "screens": [
+      {
+        "id": "bengaluru-beautiful-nandi-hills-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "bengaluru-beautiful-turahalli-forest-viewpoint",
+    "name": "Turahalli Forest Viewpoint",
+    "area": "Kanakapura Road",
+    "city": "Bengaluru",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Nature & Day Trips",
+    "note": "Quiet rocky sunset spot",
+    "screens": [
+      {
+        "id": "bengaluru-beautiful-turahalli-forest-viewpoint-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-theatre-prasads-multiplex",
+    "name": "Prasads Multiplex",
+    "area": "NTR Marg, Necklace Road",
+    "city": "Hyderabad",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Famous PCX giant screen",
+    "screens": [
+      {
+        "id": "hyderabad-theatre-prasads-multiplex-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-prasads-multiplex-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-prasads-multiplex-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-prasads-multiplex-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-prasads-multiplex-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-prasads-multiplex-s6",
+        "name": "Screen 6",
+        "format": "PCX Large Format"
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-theatre-amb-cinemas",
+    "name": "AMB Cinemas",
+    "area": "Gachibowli (Sarath City)",
+    "city": "Hyderabad",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "7-screen luxury multiplex",
+    "screens": [
+      {
+        "id": "hyderabad-theatre-amb-cinemas-s1",
+        "name": "Screen 1",
+        "format": "Dolby Atmos Laser"
+      },
+      {
+        "id": "hyderabad-theatre-amb-cinemas-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-amb-cinemas-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-amb-cinemas-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-amb-cinemas-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-amb-cinemas-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-amb-cinemas-s7",
+        "name": "Screen 7",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-theatre-aaa-cinemas",
+    "name": "AAA Cinemas",
+    "area": "Ameerpet",
+    "city": "Hyderabad",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Includes giant EPIQ screen",
+    "screens": [
+      {
+        "id": "hyderabad-theatre-aaa-cinemas-s1",
+        "name": "Screen 1",
+        "format": "EPIQ"
+      },
+      {
+        "id": "hyderabad-theatre-aaa-cinemas-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-aaa-cinemas-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-aaa-cinemas-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-aaa-cinemas-s5",
+        "name": "Screen 5",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-theatre-pvr-panjagutta",
+    "name": "PVR",
+    "area": "Panjagutta (Next Galleria)",
+    "city": "Hyderabad",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Central mall multiplex",
+    "screens": [
+      {
+        "id": "hyderabad-theatre-pvr-panjagutta-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-pvr-panjagutta-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-pvr-panjagutta-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-pvr-panjagutta-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-pvr-panjagutta-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-pvr-panjagutta-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-pvr-panjagutta-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-pvr-panjagutta-s8",
+        "name": "Screen 8",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-theatre-pvr-inorbit",
+    "name": "PVR",
+    "area": "Inorbit Mall, Madhapur",
+    "city": "Hyderabad",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Hitec City multiplex",
+    "screens": [
+      {
+        "id": "hyderabad-theatre-pvr-inorbit-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-pvr-inorbit-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-pvr-inorbit-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-pvr-inorbit-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-pvr-inorbit-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "hyderabad-theatre-pvr-inorbit-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-theatre-sudarshan-35mm",
+    "name": "Sudarshan 35mm",
+    "area": "RTC X Roads",
+    "city": "Hyderabad",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic Single Screens",
+    "note": "Legendary mass cinema hall",
+    "screens": [
+      {
+        "id": "hyderabad-theatre-sudarshan-35mm-s1",
+        "name": "Main Screen",
+        "format": "4K Dolby Atmos"
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-theatre-sandhya-70mm",
+    "name": "Sandhya 70mm",
+    "area": "RTC X Roads",
+    "city": "Hyderabad",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic Single Screens",
+    "note": "Iconic 70mm celebration theatre",
+    "screens": [
+      {
+        "id": "hyderabad-theatre-sandhya-70mm-s1",
+        "name": "Main Screen",
+        "format": "4K Dolby Atmos"
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-theatre-devi-70mm",
+    "name": "Devi 70mm",
+    "area": "RTC X Roads",
+    "city": "Hyderabad",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic Single Screens",
+    "note": "Historic single screen",
+    "screens": [
+      {
+        "id": "hyderabad-theatre-devi-70mm-s1",
+        "name": "Main Screen",
+        "format": "4K Dolby Atmos"
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-temple-birla-mandir",
+    "name": "Birla Mandir",
+    "area": "Naubat Pahad, Saifabad",
+    "city": "Hyderabad",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "White marble Venkateswara temple overlooking Hussain Sagar",
+    "screens": [
+      {
+        "id": "hyderabad-temple-birla-mandir-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-temple-chilkur-balaji-temple",
+    "name": "Chilkur Balaji Temple",
+    "area": "Chilkur (Moinabad)",
+    "city": "Hyderabad",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Ancient lakeside temple known as Visa Balaji",
+    "screens": [
+      {
+        "id": "hyderabad-temple-chilkur-balaji-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-temple-yadadri-yadagirigutta-temple",
+    "name": "Yadadri (Yadagirigutta) Temple",
+    "area": "Yadagirigutta",
+    "city": "Hyderabad",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Grand renovated hilltop Lakshmi Narasimha temple",
+    "screens": [
+      {
+        "id": "hyderabad-temple-yadadri-yadagirigutta-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-temple-sri-jagannath-temple",
+    "name": "Sri Jagannath Temple",
+    "area": "Banjara Hills, Road No. 12",
+    "city": "Hyderabad",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Red sandstone replica of Puri Jagannath",
+    "screens": [
+      {
+        "id": "hyderabad-temple-sri-jagannath-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-temple-peddamma-thalli-temple",
+    "name": "Peddamma Thalli Temple",
+    "area": "Jubilee Hills",
+    "city": "Hyderabad",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Famous Shakti temple in Jubilee Hills",
+    "screens": [
+      {
+        "id": "hyderabad-temple-peddamma-thalli-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-temple-sanghi-temple",
+    "name": "Sanghi Temple",
+    "area": "Sanghi Nagar, Hayathnagar",
+    "city": "Hyderabad",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Hilltop Chola-Chalukya temple complex",
+    "screens": [
+      {
+        "id": "hyderabad-temple-sanghi-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-temple-karmanghat-hanuman-temple",
+    "name": "Karmanghat Hanuman Temple",
+    "area": "Karmanghat",
+    "city": "Hyderabad",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Centuries-old Hanuman temple",
+    "screens": [
+      {
+        "id": "hyderabad-temple-karmanghat-hanuman-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-temple-balkampet-yellamma-temple",
+    "name": "Balkampet Yellamma Temple",
+    "area": "Balkampet",
+    "city": "Hyderabad",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Historic underground Shakti shrine",
+    "screens": [
+      {
+        "id": "hyderabad-temple-balkampet-yellamma-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-temple-keesaragutta-temple",
+    "name": "Keesaragutta Temple",
+    "area": "Keesara",
+    "city": "Hyderabad",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Sacred Ramalingeshwara hilltop temple",
+    "screens": [
+      {
+        "id": "hyderabad-temple-keesaragutta-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-temple-iskcon-hyderabad",
+    "name": "ISKCON Hyderabad",
+    "area": "Abids, Nampally Station Road",
+    "city": "Hyderabad",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Peaceful Sri Radha Madanmohan temple",
+    "screens": [
+      {
+        "id": "hyderabad-temple-iskcon-hyderabad-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-food-paradise-biryani",
+    "name": "Paradise Biryani",
+    "area": "Secunderabad / Hitec City",
+    "city": "Hyderabad",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Biryani & Classics",
+    "note": "Classic Hyderabadi dum biryani",
+    "screens": [
+      {
+        "id": "hyderabad-food-paradise-biryani-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-food-bawarchi",
+    "name": "Bawarchi",
+    "area": "RTC X Roads",
+    "city": "Hyderabad",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Biryani & Classics",
+    "note": "Beloved authentic Hyderabadi biryani",
+    "screens": [
+      {
+        "id": "hyderabad-food-bawarchi-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-food-shah-ghouse",
+    "name": "Shah Ghouse",
+    "area": "Tolichowki / Charminar",
+    "city": "Hyderabad",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Biryani & Classics",
+    "note": "Biryani, haleem & Irani chai",
+    "screens": [
+      {
+        "id": "hyderabad-food-shah-ghouse-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-food-hotel-shadab",
+    "name": "Hotel Shadab",
+    "area": "Old City (near Charminar)",
+    "city": "Hyderabad",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Biryani & Classics",
+    "note": "Classic Old City biryani & kebabs",
+    "screens": [
+      {
+        "id": "hyderabad-food-hotel-shadab-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-food-chutneys",
+    "name": "Chutneys",
+    "area": "Banjara Hills / Jubilee Hills",
+    "city": "Hyderabad",
+    "placeType": "food",
+    "category": "food",
+    "group": "Tiffin & Cafes",
+    "note": "Famous steam dosa, MLA pesarattu & chutneys",
+    "screens": [
+      {
+        "id": "hyderabad-food-chutneys-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-food-niloufer-cafe",
+    "name": "Niloufer Cafe",
+    "area": "Lakdikapul / Banjara Hills",
+    "city": "Hyderabad",
+    "placeType": "food",
+    "category": "food",
+    "group": "Tiffin & Cafes",
+    "note": "Iconic Irani chai & Osmania biscuits",
+    "screens": [
+      {
+        "id": "hyderabad-food-niloufer-cafe-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-food-pista-house",
+    "name": "Pista House",
+    "area": "Charminar / Tolichowki",
+    "city": "Hyderabad",
+    "placeType": "food",
+    "category": "food",
+    "group": "Tiffin & Cafes",
+    "note": "Renowned haleem & bakery items",
+    "screens": [
+      {
+        "id": "hyderabad-food-pista-house-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-food-karachi-bakery",
+    "name": "Karachi Bakery",
+    "area": "Moazzam Jahi Market / Banjara Hills",
+    "city": "Hyderabad",
+    "placeType": "food",
+    "category": "food",
+    "group": "Tiffin & Cafes",
+    "note": "Classic fruit biscuits",
+    "screens": [
+      {
+        "id": "hyderabad-food-karachi-bakery-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-beautiful-charminar",
+    "name": "Charminar",
+    "area": "Old City, Laad Bazaar",
+    "city": "Hyderabad",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Monuments & Heritage",
+    "note": "Iconic 1591 four-minaret landmark",
+    "screens": [
+      {
+        "id": "hyderabad-beautiful-charminar-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-beautiful-golconda-fort",
+    "name": "Golconda Fort",
+    "area": "Ibrahim Bagh",
+    "city": "Hyderabad",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Monuments & Heritage",
+    "note": "Historic citadel with sunset views & light show",
+    "screens": [
+      {
+        "id": "hyderabad-beautiful-golconda-fort-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-beautiful-hussain-sagar-lake-tank-bund",
+    "name": "Hussain Sagar Lake & Tank Bund",
+    "area": "Necklace Road",
+    "city": "Hyderabad",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Lakes & Scenic Spots",
+    "note": "Heart-shaped lake with Buddha statue",
+    "screens": [
+      {
+        "id": "hyderabad-beautiful-hussain-sagar-lake-tank-bund-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-beautiful-qutb-shahi-tombs",
+    "name": "Qutb Shahi Tombs",
+    "area": "Ibrahim Bagh",
+    "city": "Hyderabad",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Monuments & Heritage",
+    "note": "Grand royal necropolis & gardens",
+    "screens": [
+      {
+        "id": "hyderabad-beautiful-qutb-shahi-tombs-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-beautiful-salar-jung-museum",
+    "name": "Salar Jung Museum",
+    "area": "Darulshifa",
+    "city": "Hyderabad",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Monuments & Heritage",
+    "note": "Vast art & antique museum",
+    "screens": [
+      {
+        "id": "hyderabad-beautiful-salar-jung-museum-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-beautiful-ramoji-film-city",
+    "name": "Ramoji Film City",
+    "area": "Hayathnagar",
+    "city": "Hyderabad",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Day Trips & Parks",
+    "note": "World's largest film studio complex",
+    "screens": [
+      {
+        "id": "hyderabad-beautiful-ramoji-film-city-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-beautiful-durgam-cheruvu-cable-bridge",
+    "name": "Durgam Cheruvu Cable Bridge",
+    "area": "Madhapur / Jubilee Hills",
+    "city": "Hyderabad",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Lakes & Scenic Spots",
+    "note": "Illuminated cable-stayed lake bridge",
+    "screens": [
+      {
+        "id": "hyderabad-beautiful-durgam-cheruvu-cable-bridge-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "hyderabad-beautiful-kbr-national-park",
+    "name": "KBR National Park",
+    "area": "Jubilee Hills",
+    "city": "Hyderabad",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Lakes & Scenic Spots",
+    "note": "Green walking loop in the city",
+    "screens": [
+      {
+        "id": "hyderabad-beautiful-kbr-national-park-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-theatre-pvr-sathyam-cinemas",
+    "name": "PVR Sathyam Cinemas",
+    "area": "Royapettah",
+    "city": "Chennai",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Legendary Chennai cinema icon",
+    "screens": [
+      {
+        "id": "chennai-theatre-pvr-sathyam-cinemas-s1",
+        "name": "Sathyam",
+        "format": "Dolby Atmos"
+      },
+      {
+        "id": "chennai-theatre-pvr-sathyam-cinemas-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-pvr-sathyam-cinemas-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-pvr-sathyam-cinemas-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-pvr-sathyam-cinemas-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-pvr-sathyam-cinemas-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-theatre-devi-cineplex",
+    "name": "Devi Cineplex",
+    "area": "Anna Salai (Mount Road)",
+    "city": "Chennai",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Historic 4-screen cineplex",
+    "screens": [
+      {
+        "id": "chennai-theatre-devi-cineplex-s1",
+        "name": "Devi",
+        "format": "4K Dolby Atmos"
+      },
+      {
+        "id": "chennai-theatre-devi-cineplex-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-devi-cineplex-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-devi-cineplex-s4",
+        "name": "Screen 4",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-theatre-pvr-palazzo",
+    "name": "PVR Palazzo",
+    "area": "Nexus Vijaya Mall, Vadapalani",
+    "city": "Chennai",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Grand mall multiplex with IMAX",
+    "screens": [
+      {
+        "id": "chennai-theatre-pvr-palazzo-s1",
+        "name": "Screen 1",
+        "format": "IMAX"
+      },
+      {
+        "id": "chennai-theatre-pvr-palazzo-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-pvr-palazzo-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-pvr-palazzo-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-pvr-palazzo-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-pvr-palazzo-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-pvr-palazzo-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-pvr-palazzo-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-pvr-palazzo-s9",
+        "name": "Screen 9",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-theatre-rohini-silver-screens",
+    "name": "Rohini Silver Screens",
+    "area": "Koyambedu",
+    "city": "Chennai",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Famous FDFS celebration hub",
+    "screens": [
+      {
+        "id": "chennai-theatre-rohini-silver-screens-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-rohini-silver-screens-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-rohini-silver-screens-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-rohini-silver-screens-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-rohini-silver-screens-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "chennai-theatre-rohini-silver-screens-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-theatre-kamala-cinemas",
+    "name": "Kamala Cinemas",
+    "area": "Vadapalani",
+    "city": "Chennai",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic Single Screens",
+    "note": "Popular upgraded classic cinema",
+    "screens": [
+      {
+        "id": "chennai-theatre-kamala-cinemas-s1",
+        "name": "Screen 1",
+        "format": "4K Laser Atmos"
+      },
+      {
+        "id": "chennai-theatre-kamala-cinemas-s2",
+        "name": "Screen 2",
+        "format": "4K Atmos"
+      }
+    ]
+  },
+  {
+    "id": "chennai-temple-kapaleeshwarar-temple",
+    "name": "Kapaleeshwarar Temple",
+    "area": "Mylapore",
+    "city": "Chennai",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Iconic colorful Dravidian Shiva temple",
+    "screens": [
+      {
+        "id": "chennai-temple-kapaleeshwarar-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-temple-parthasarathy-temple",
+    "name": "Parthasarathy Temple",
+    "area": "Triplicane",
+    "city": "Chennai",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "8th-century Pallava Vishnu temple",
+    "screens": [
+      {
+        "id": "chennai-temple-parthasarathy-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-temple-vadapalani-andavar-temple",
+    "name": "Vadapalani Andavar Temple",
+    "area": "Vadapalani",
+    "city": "Chennai",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Revered Lord Murugan temple",
+    "screens": [
+      {
+        "id": "chennai-temple-vadapalani-andavar-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-temple-marundeeswarar-temple",
+    "name": "Marundeeswarar Temple",
+    "area": "Thiruvanmiyur",
+    "city": "Chennai",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Ancient temple of the healing Shiva",
+    "screens": [
+      {
+        "id": "chennai-temple-marundeeswarar-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-temple-ashtalakshmi-temple",
+    "name": "Ashtalakshmi Temple",
+    "area": "Besant Nagar Beach",
+    "city": "Chennai",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Unique seaside temple to eight forms of Lakshmi",
+    "screens": [
+      {
+        "id": "chennai-temple-ashtalakshmi-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-temple-sri-kalikambal-temple",
+    "name": "Sri Kalikambal Temple",
+    "area": "Parry's Corner",
+    "city": "Chennai",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Historic shrine in George Town",
+    "screens": [
+      {
+        "id": "chennai-temple-sri-kalikambal-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-food-murugan-idli-shop",
+    "name": "Murugan Idli Shop",
+    "area": "T. Nagar / Besant Nagar",
+    "city": "Chennai",
+    "placeType": "food",
+    "category": "food",
+    "group": "Classic South Indian",
+    "note": "Soft idlis, podi & jigarthanda",
+    "screens": [
+      {
+        "id": "chennai-food-murugan-idli-shop-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-food-ratna-cafe",
+    "name": "Ratna Cafe",
+    "area": "Triplicane",
+    "city": "Chennai",
+    "placeType": "food",
+    "category": "food",
+    "group": "Classic South Indian",
+    "note": "Famous sambar idli since 1948",
+    "screens": [
+      {
+        "id": "chennai-food-ratna-cafe-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-food-sangeetha-veg-restaurant",
+    "name": "Sangeetha Veg Restaurant",
+    "area": "Adyar / T. Nagar",
+    "city": "Chennai",
+    "placeType": "food",
+    "category": "food",
+    "group": "Classic South Indian",
+    "note": "Consistent Chennai tiffin & meals",
+    "screens": [
+      {
+        "id": "chennai-food-sangeetha-veg-restaurant-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-food-nair-mess",
+    "name": "Nair Mess",
+    "area": "Triplicane",
+    "city": "Chennai",
+    "placeType": "food",
+    "category": "food",
+    "group": "Meals & Local Legends",
+    "note": "Iconic homestyle Tamil non-veg meals",
+    "screens": [
+      {
+        "id": "chennai-food-nair-mess-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-food-junior-kuppanna",
+    "name": "Junior Kuppanna",
+    "area": "T. Nagar / Nungambakkam",
+    "city": "Chennai",
+    "placeType": "food",
+    "category": "food",
+    "group": "Meals & Local Legends",
+    "note": "Kongu-style biryani & pepper chicken",
+    "screens": [
+      {
+        "id": "chennai-food-junior-kuppanna-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-beautiful-marina-beach",
+    "name": "Marina Beach",
+    "area": "Triplicane / Mylapore",
+    "city": "Chennai",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Beaches & Coast",
+    "note": "Iconic urban shoreline & sunrise views",
+    "screens": [
+      {
+        "id": "chennai-beautiful-marina-beach-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-beautiful-elliot-s-beach-besant-nagar",
+    "name": "Elliot's Beach (Besant Nagar)",
+    "area": "Besant Nagar",
+    "city": "Chennai",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Beaches & Coast",
+    "note": "Lively evening promenade",
+    "screens": [
+      {
+        "id": "chennai-beautiful-elliot-s-beach-besant-nagar-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-beautiful-mahabalipuram-shore-temple",
+    "name": "Mahabalipuram Shore Temple",
+    "area": "Mahabalipuram (55 km)",
+    "city": "Chennai",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Heritage & Day Trips",
+    "note": "UNESCO rock-cut coastal monuments",
+    "screens": [
+      {
+        "id": "chennai-beautiful-mahabalipuram-shore-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-beautiful-semmozhi-poonga",
+    "name": "Semmozhi Poonga",
+    "area": "Cathedral Road",
+    "city": "Chennai",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Parks & Culture",
+    "note": "Botanical garden in central Chennai",
+    "screens": [
+      {
+        "id": "chennai-beautiful-semmozhi-poonga-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-beautiful-dakshinachitra",
+    "name": "DakshinaChitra",
+    "area": "ECR, Muttukadu",
+    "city": "Chennai",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Parks & Culture",
+    "note": "Living museum of South Indian heritage",
+    "screens": [
+      {
+        "id": "chennai-beautiful-dakshinachitra-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "chennai-beautiful-fort-st-george",
+    "name": "Fort St. George",
+    "area": "Rajaji Salai",
+    "city": "Chennai",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Heritage & Day Trips",
+    "note": "Historic 1644 coastal fort & museum",
+    "screens": [
+      {
+        "id": "chennai-beautiful-fort-st-george-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-theatre-regal-cinema",
+    "name": "Regal Cinema",
+    "area": "Colaba Causeway",
+    "city": "Mumbai",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic Single Screens",
+    "note": "Art Deco heritage theatre (1933)",
+    "screens": [
+      {
+        "id": "mumbai-theatre-regal-cinema-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "mumbai-theatre-maratha-mandir",
+    "name": "Maratha Mandir",
+    "area": "Mumbai Central",
+    "city": "Mumbai",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic Single Screens",
+    "note": "Legendary historic single screen",
+    "screens": [
+      {
+        "id": "mumbai-theatre-maratha-mandir-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "mumbai-theatre-gaiety-galaxy",
+    "name": "Gaiety Galaxy",
+    "area": "Bandra West",
+    "city": "Mumbai",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic Single Screens",
+    "note": "Iconic multi-screen single-house setup",
+    "screens": [
+      {
+        "id": "mumbai-theatre-gaiety-galaxy-s1",
+        "name": "Gaiety",
+        "format": "Single Hall"
+      },
+      {
+        "id": "mumbai-theatre-gaiety-galaxy-s2",
+        "name": "Galaxy",
+        "format": "Single Hall"
+      }
+    ]
+  },
+  {
+    "id": "mumbai-theatre-liberty-cinema",
+    "name": "Liberty Cinema",
+    "area": "Marine Lines",
+    "city": "Mumbai",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic Single Screens",
+    "note": "Classic Art Deco auditorium",
+    "screens": [
+      {
+        "id": "mumbai-theatre-liberty-cinema-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "mumbai-theatre-pvr-imax",
+    "name": "PVR IMAX",
+    "area": "Wadala (Bhakti Park)",
+    "city": "Mumbai",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Historic Mumbai IMAX complex",
+    "screens": [
+      {
+        "id": "mumbai-theatre-pvr-imax-s1",
+        "name": "Screen 1",
+        "format": "IMAX"
+      },
+      {
+        "id": "mumbai-theatre-pvr-imax-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "mumbai-theatre-pvr-imax-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "mumbai-theatre-pvr-imax-s4",
+        "name": "Screen 4",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-theatre-pvr-icon",
+    "name": "PVR ICON",
+    "area": "Oberoi Mall, Goregaon East",
+    "city": "Mumbai",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Premium suburban multiplex",
+    "screens": [
+      {
+        "id": "mumbai-theatre-pvr-icon-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "mumbai-theatre-pvr-icon-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "mumbai-theatre-pvr-icon-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "mumbai-theatre-pvr-icon-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "mumbai-theatre-pvr-icon-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "mumbai-theatre-pvr-icon-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-temple-shree-siddhivinayak-temple",
+    "name": "Shree Siddhivinayak Temple",
+    "area": "Prabhadevi",
+    "city": "Mumbai",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Mumbai's most revered Ganesha temple",
+    "screens": [
+      {
+        "id": "mumbai-temple-shree-siddhivinayak-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-temple-mahalaxmi-temple",
+    "name": "Mahalaxmi Temple",
+    "area": "Bhulabhai Desai Road",
+    "city": "Mumbai",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Historic sea-facing Shakti temple",
+    "screens": [
+      {
+        "id": "mumbai-temple-mahalaxmi-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-temple-mumba-devi-temple",
+    "name": "Mumba Devi Temple",
+    "area": "Zaveri Bazaar, Bhuleshwar",
+    "city": "Mumbai",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Namesake patron goddess of Mumbai",
+    "screens": [
+      {
+        "id": "mumbai-temple-mumba-devi-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-temple-babulnath-temple",
+    "name": "Babulnath Temple",
+    "area": "Malabar Hill",
+    "city": "Mumbai",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Hilltop ancient Shiva temple",
+    "screens": [
+      {
+        "id": "mumbai-temple-babulnath-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-temple-iskcon-juhu",
+    "name": "ISKCON Juhu",
+    "area": "Juhu, Hare Krishna Land",
+    "city": "Mumbai",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Iconic marble temple & prasad",
+    "screens": [
+      {
+        "id": "mumbai-temple-iskcon-juhu-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-temple-walkeshwar-banganga-tank",
+    "name": "Walkeshwar & Banganga Tank",
+    "area": "Malabar Hill",
+    "city": "Mumbai",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Ancient sacred water tank & temples",
+    "screens": [
+      {
+        "id": "mumbai-temple-walkeshwar-banganga-tank-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-food-britannia-co",
+    "name": "Britannia & Co.",
+    "area": "Ballard Estate, Fort",
+    "city": "Mumbai",
+    "placeType": "food",
+    "category": "food",
+    "group": "Irani Cafes & Legends",
+    "note": "Famous berry pulao",
+    "screens": [
+      {
+        "id": "mumbai-food-britannia-co-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-food-kyani-co",
+    "name": "Kyani & Co.",
+    "area": "Marine Lines",
+    "city": "Mumbai",
+    "placeType": "food",
+    "category": "food",
+    "group": "Irani Cafes & Legends",
+    "note": "Heritage Irani bakery since 1904",
+    "screens": [
+      {
+        "id": "mumbai-food-kyani-co-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-food-leopold-cafe",
+    "name": "Leopold Cafe",
+    "area": "Colaba Causeway",
+    "city": "Mumbai",
+    "placeType": "food",
+    "category": "food",
+    "group": "Irani Cafes & Legends",
+    "note": "Historic 1871 cafe",
+    "screens": [
+      {
+        "id": "mumbai-food-leopold-cafe-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-food-ram-ashraya",
+    "name": "Ram Ashraya",
+    "area": "Matunga East",
+    "city": "Mumbai",
+    "placeType": "food",
+    "category": "food",
+    "group": "South Indian & Street Food",
+    "note": "Beloved Udupi breakfast icon",
+    "screens": [
+      {
+        "id": "mumbai-food-ram-ashraya-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-food-sardar-pav-bhaji",
+    "name": "Sardar Pav Bhaji",
+    "area": "Tardeo",
+    "city": "Mumbai",
+    "placeType": "food",
+    "category": "food",
+    "group": "South Indian & Street Food",
+    "note": "Famous butter-loaded pav bhaji",
+    "screens": [
+      {
+        "id": "mumbai-food-sardar-pav-bhaji-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-food-bademiya",
+    "name": "Bademiya",
+    "area": "Colaba",
+    "city": "Mumbai",
+    "placeType": "food",
+    "category": "food",
+    "group": "South Indian & Street Food",
+    "note": "Late-night iconic kebab rolls",
+    "screens": [
+      {
+        "id": "mumbai-food-bademiya-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-beautiful-marine-drive",
+    "name": "Marine Drive",
+    "area": "South Mumbai",
+    "city": "Mumbai",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Coast & Landmarks",
+    "note": "The Queen's Necklace sunset promenade",
+    "screens": [
+      {
+        "id": "mumbai-beautiful-marine-drive-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-beautiful-gateway-of-india",
+    "name": "Gateway of India",
+    "area": "Apollo Bunder, Colaba",
+    "city": "Mumbai",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Coast & Landmarks",
+    "note": "Iconic waterfront arch monument",
+    "screens": [
+      {
+        "id": "mumbai-beautiful-gateway-of-india-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-beautiful-bandra-worli-sea-link",
+    "name": "Bandra-Worli Sea Link",
+    "area": "Bandra / Worli",
+    "city": "Mumbai",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Coast & Landmarks",
+    "note": "Iconic cable-stayed sea bridge",
+    "screens": [
+      {
+        "id": "mumbai-beautiful-bandra-worli-sea-link-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-beautiful-elephanta-caves",
+    "name": "Elephanta Caves",
+    "area": "Elephanta Island (ferry)",
+    "city": "Mumbai",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Heritage & Nature",
+    "note": "UNESCO rock-cut Shiva caves",
+    "screens": [
+      {
+        "id": "mumbai-beautiful-elephanta-caves-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-beautiful-sanjay-gandhi-national-park",
+    "name": "Sanjay Gandhi National Park",
+    "area": "Borivali East",
+    "city": "Mumbai",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Heritage & Nature",
+    "note": "Forest trails & Kanheri Caves",
+    "screens": [
+      {
+        "id": "mumbai-beautiful-sanjay-gandhi-national-park-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "mumbai-beautiful-juhu-beach",
+    "name": "Juhu Beach",
+    "area": "Juhu",
+    "city": "Mumbai",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Coast & Landmarks",
+    "note": "Famous sunset & chaat shoreline",
+    "screens": [
+      {
+        "id": "mumbai-beautiful-juhu-beach-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-theatre-pvr-plaza",
+    "name": "PVR Plaza",
+    "area": "Connaught Place",
+    "city": "Delhi NCR",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic & Heritage Halls",
+    "note": "Historic heritage cinema restored by PVR",
+    "screens": [
+      {
+        "id": "delhi-ncr-theatre-pvr-plaza-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-theatre-delite-cinema",
+    "name": "Delite Cinema",
+    "area": "Asaf Ali Road (Daryaganj)",
+    "city": "Delhi NCR",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic & Heritage Halls",
+    "note": "Classic Old Delhi cinema",
+    "screens": [
+      {
+        "id": "delhi-ncr-theatre-delite-cinema-s1",
+        "name": "Delite",
+        "format": "Main Hall"
+      },
+      {
+        "id": "delhi-ncr-theatre-delite-cinema-s2",
+        "name": "Delite Diamond",
+        "format": "Mini Hall"
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-theatre-pvr-director-s-cut",
+    "name": "PVR Director's Cut",
+    "area": "Ambience Mall, Vasant Kunj",
+    "city": "Delhi NCR",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Ultra-luxury dine-in cinema",
+    "screens": [
+      {
+        "id": "delhi-ncr-theatre-pvr-director-s-cut-s1",
+        "name": "Audi 1",
+        "format": "Luxury Lounge"
+      },
+      {
+        "id": "delhi-ncr-theatre-pvr-director-s-cut-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "delhi-ncr-theatre-pvr-director-s-cut-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "delhi-ncr-theatre-pvr-director-s-cut-s4",
+        "name": "Screen 4",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-theatre-cin-polis",
+    "name": "Cinépolis",
+    "area": "DLF Avenue, Saket",
+    "city": "Delhi NCR",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Popular South Delhi multiplex",
+    "screens": [
+      {
+        "id": "delhi-ncr-theatre-cin-polis-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "delhi-ncr-theatre-cin-polis-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "delhi-ncr-theatre-cin-polis-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "delhi-ncr-theatre-cin-polis-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "delhi-ncr-theatre-cin-polis-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "delhi-ncr-theatre-cin-polis-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-temple-swaminarayan-akshardham",
+    "name": "Swaminarayan Akshardham",
+    "area": "Noida Link Road, East Delhi",
+    "city": "Delhi NCR",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Grand carved stone temple & water show",
+    "screens": [
+      {
+        "id": "delhi-ncr-temple-swaminarayan-akshardham-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-temple-lotus-temple",
+    "name": "Lotus Temple",
+    "area": "Kalkaji",
+    "city": "Delhi NCR",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Iconic lotus-shaped Bahá'í House of Worship",
+    "screens": [
+      {
+        "id": "delhi-ncr-temple-lotus-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-temple-birla-mandir-laxminarayan",
+    "name": "Birla Mandir (Laxminarayan)",
+    "area": "Mandir Marg, CP",
+    "city": "Delhi NCR",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Historic temple inaugurated in 1939",
+    "screens": [
+      {
+        "id": "delhi-ncr-temple-birla-mandir-laxminarayan-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-temple-chhatarpur-temple",
+    "name": "Chhatarpur Temple",
+    "area": "Mehrauli",
+    "city": "Delhi NCR",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Sprawling marble Katyayani temple complex",
+    "screens": [
+      {
+        "id": "delhi-ncr-temple-chhatarpur-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-temple-iskcon-temple",
+    "name": "ISKCON Temple",
+    "area": "East of Kailash",
+    "city": "Delhi NCR",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Hilltop temple with Vedic museum",
+    "screens": [
+      {
+        "id": "delhi-ncr-temple-iskcon-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-temple-gurudwara-bangla-sahib",
+    "name": "Gurudwara Bangla Sahib",
+    "area": "Connaught Place",
+    "city": "Delhi NCR",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Serene golden-domed Sikh shrine & sarovar",
+    "screens": [
+      {
+        "id": "delhi-ncr-temple-gurudwara-bangla-sahib-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-temple-kalkaji-mandir",
+    "name": "Kalkaji Mandir",
+    "area": "Kalkaji",
+    "city": "Delhi NCR",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Ancient Kali temple",
+    "screens": [
+      {
+        "id": "delhi-ncr-temple-kalkaji-mandir-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-food-karim-s",
+    "name": "Karim's",
+    "area": "Jama Masjid, Old Delhi",
+    "city": "Delhi NCR",
+    "placeType": "food",
+    "category": "food",
+    "group": "Old Delhi & Classics",
+    "note": "Mughlai kebabs & curries since 1913",
+    "screens": [
+      {
+        "id": "delhi-ncr-food-karim-s-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-food-paranthe-wali-gali",
+    "name": "Paranthe Wali Gali",
+    "area": "Chandni Chowk",
+    "city": "Delhi NCR",
+    "placeType": "food",
+    "category": "food",
+    "group": "Old Delhi & Classics",
+    "note": "Historic stuffed paratha lane",
+    "screens": [
+      {
+        "id": "delhi-ncr-food-paranthe-wali-gali-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-food-indian-coffee-house",
+    "name": "Indian Coffee House",
+    "area": "Connaught Place",
+    "city": "Delhi NCR",
+    "placeType": "food",
+    "category": "food",
+    "group": "Cafes & Fine Classics",
+    "note": "Nostalgic rooftop heritage coffee house",
+    "screens": [
+      {
+        "id": "delhi-ncr-food-indian-coffee-house-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-food-saravana-bhavan",
+    "name": "Saravana Bhavan",
+    "area": "Janpath / Connaught Place",
+    "city": "Delhi NCR",
+    "placeType": "food",
+    "category": "food",
+    "group": "Cafes & Fine Classics",
+    "note": "Iconic South Indian stop in CP",
+    "screens": [
+      {
+        "id": "delhi-ncr-food-saravana-bhavan-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-food-the-big-chill-cafe",
+    "name": "The Big Chill Cafe",
+    "area": "Khan Market / CP",
+    "city": "Delhi NCR",
+    "placeType": "food",
+    "category": "food",
+    "group": "Cafes & Fine Classics",
+    "note": "Famous pastas & milkshakes",
+    "screens": [
+      {
+        "id": "delhi-ncr-food-the-big-chill-cafe-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-food-bukhara",
+    "name": "Bukhara",
+    "area": "ITC Maurya, Chanakyapuri",
+    "city": "Delhi NCR",
+    "placeType": "food",
+    "category": "food",
+    "group": "Cafes & Fine Classics",
+    "note": "World-famous dal bukhara & tandoor",
+    "screens": [
+      {
+        "id": "delhi-ncr-food-bukhara-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-beautiful-india-gate-kartavya-path",
+    "name": "India Gate & Kartavya Path",
+    "area": "Central Delhi",
+    "city": "Delhi NCR",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Monuments & Heritage",
+    "note": "Iconic war memorial & evening promenade",
+    "screens": [
+      {
+        "id": "delhi-ncr-beautiful-india-gate-kartavya-path-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-beautiful-qutub-minar",
+    "name": "Qutub Minar",
+    "area": "Mehrauli",
+    "city": "Delhi NCR",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Monuments & Heritage",
+    "note": "UNESCO tallest brick minaret",
+    "screens": [
+      {
+        "id": "delhi-ncr-beautiful-qutub-minar-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-beautiful-humayun-s-tomb",
+    "name": "Humayun's Tomb",
+    "area": "Nizamuddin East",
+    "city": "Delhi NCR",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Monuments & Heritage",
+    "note": "UNESCO Mughal garden tomb",
+    "screens": [
+      {
+        "id": "delhi-ncr-beautiful-humayun-s-tomb-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-beautiful-red-fort-lal-qila",
+    "name": "Red Fort (Lal Qila)",
+    "area": "Old Delhi",
+    "city": "Delhi NCR",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Monuments & Heritage",
+    "note": "Iconic historic Mughal fortress",
+    "screens": [
+      {
+        "id": "delhi-ncr-beautiful-red-fort-lal-qila-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-beautiful-lodhi-garden",
+    "name": "Lodhi Garden",
+    "area": "Lodhi Road",
+    "city": "Delhi NCR",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Parks & Heritage",
+    "note": "Tranquil 15th-century tombs in lush gardens",
+    "screens": [
+      {
+        "id": "delhi-ncr-beautiful-lodhi-garden-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-beautiful-hauz-khas-complex-lake",
+    "name": "Hauz Khas Complex & Lake",
+    "area": "Hauz Khas Village",
+    "city": "Delhi NCR",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Parks & Heritage",
+    "note": "Historic ruins overlooking a deer park & lake",
+    "screens": [
+      {
+        "id": "delhi-ncr-beautiful-hauz-khas-complex-lake-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "delhi-ncr-beautiful-agrasen-ki-baoli",
+    "name": "Agrasen ki Baoli",
+    "area": "Hailey Road, CP",
+    "city": "Delhi NCR",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Monuments & Heritage",
+    "note": "Atmospheric ancient stepwell",
+    "screens": [
+      {
+        "id": "delhi-ncr-beautiful-agrasen-ki-baoli-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-theatre-nandan",
+    "name": "Nandan",
+    "area": "AJC Bose Road, Rabindra Sadan",
+    "city": "Kolkata",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic & Heritage Halls",
+    "note": "Iconic cultural & film festival cinema",
+    "screens": [
+      {
+        "id": "kolkata-theatre-nandan-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "kolkata-theatre-priya-cinema",
+    "name": "Priya Cinema",
+    "area": "Deshapriya Park",
+    "city": "Kolkata",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic & Heritage Halls",
+    "note": "Beloved heritage South Kolkata hall",
+    "screens": [
+      {
+        "id": "kolkata-theatre-priya-cinema-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "kolkata-theatre-inox-south-city",
+    "name": "INOX South City",
+    "area": "South City Mall, Jadavpur",
+    "city": "Kolkata",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Popular mall multiplex",
+    "screens": [
+      {
+        "id": "kolkata-theatre-inox-south-city-s1",
+        "name": "Screen 1",
+        "format": "IMAX"
+      },
+      {
+        "id": "kolkata-theatre-inox-south-city-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "kolkata-theatre-inox-south-city-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "kolkata-theatre-inox-south-city-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "kolkata-theatre-inox-south-city-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "kolkata-theatre-inox-south-city-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-theatre-navina-cinema",
+    "name": "Navina Cinema",
+    "area": "Tollygunge",
+    "city": "Kolkata",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic & Heritage Halls",
+    "note": "Classic single-screen landmark",
+    "screens": [
+      {
+        "id": "kolkata-theatre-navina-cinema-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "kolkata-temple-kalighat-kali-temple",
+    "name": "Kalighat Kali Temple",
+    "area": "Kalighat",
+    "city": "Kolkata",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "One of the sacred Shakti Peethas",
+    "screens": [
+      {
+        "id": "kolkata-temple-kalighat-kali-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-temple-dakshineswar-kali-temple",
+    "name": "Dakshineswar Kali Temple",
+    "area": "Dakshineswar (Hooghly bank)",
+    "city": "Kolkata",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Historic riverside Navaratna temple",
+    "screens": [
+      {
+        "id": "kolkata-temple-dakshineswar-kali-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-temple-belur-math",
+    "name": "Belur Math",
+    "area": "Howrah (West bank)",
+    "city": "Kolkata",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Ramakrishna Mission headquarters by the river",
+    "screens": [
+      {
+        "id": "kolkata-temple-belur-math-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-temple-birla-mandir",
+    "name": "Birla Mandir",
+    "area": "Ballygunge",
+    "city": "Kolkata",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Ornate white marble temple",
+    "screens": [
+      {
+        "id": "kolkata-temple-birla-mandir-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-temple-thanthania-kalibari",
+    "name": "Thanthania Kalibari",
+    "area": "Bidhan Sarani, North Kolkata",
+    "city": "Kolkata",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Historic 1803 Kali shrine",
+    "screens": [
+      {
+        "id": "kolkata-temple-thanthania-kalibari-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-food-peter-cat",
+    "name": "Peter Cat",
+    "area": "Park Street",
+    "city": "Kolkata",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Dining & Bakeries",
+    "note": "Famous Chelo Kebab",
+    "screens": [
+      {
+        "id": "kolkata-food-peter-cat-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-food-flurys",
+    "name": "Flurys",
+    "area": "Park Street",
+    "city": "Kolkata",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Dining & Bakeries",
+    "note": "Legendary heritage tearoom since 1927",
+    "screens": [
+      {
+        "id": "kolkata-food-flurys-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-food-arsalan",
+    "name": "Arsalan",
+    "area": "Park Circus",
+    "city": "Kolkata",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Dining & Bakeries",
+    "note": "Classic Kolkata biryani with potato",
+    "screens": [
+      {
+        "id": "kolkata-food-arsalan-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-food-6-ballygunge-place",
+    "name": "6 Ballygunge Place",
+    "area": "Ballygunge",
+    "city": "Kolkata",
+    "placeType": "food",
+    "category": "food",
+    "group": "Bengali Heritage & Sweets",
+    "note": "Authentic heritage Bengali thali",
+    "screens": [
+      {
+        "id": "kolkata-food-6-ballygunge-place-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-food-balaram-mullick-radharaman-mullick",
+    "name": "Balaram Mullick & Radharaman Mullick",
+    "area": "Bhowanipore",
+    "city": "Kolkata",
+    "placeType": "food",
+    "category": "food",
+    "group": "Bengali Heritage & Sweets",
+    "note": "Classic mishti & sandesh",
+    "screens": [
+      {
+        "id": "kolkata-food-balaram-mullick-radharaman-mullick-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-food-kusum-rolls",
+    "name": "Kusum Rolls",
+    "area": "Park Street",
+    "city": "Kolkata",
+    "placeType": "food",
+    "category": "food",
+    "group": "Bengali Heritage & Sweets",
+    "note": "Iconic Kolkata kathi rolls",
+    "screens": [
+      {
+        "id": "kolkata-food-kusum-rolls-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-beautiful-victoria-memorial",
+    "name": "Victoria Memorial",
+    "area": "Maidan",
+    "city": "Kolkata",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Heritage & Riverfront",
+    "note": "Grand marble monument & gardens",
+    "screens": [
+      {
+        "id": "kolkata-beautiful-victoria-memorial-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-beautiful-howrah-bridge-rabindra-setu",
+    "name": "Howrah Bridge (Rabindra Setu)",
+    "area": "Hooghly River",
+    "city": "Kolkata",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Heritage & Riverfront",
+    "note": "Iconic cantilever bridge",
+    "screens": [
+      {
+        "id": "kolkata-beautiful-howrah-bridge-rabindra-setu-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-beautiful-prinsep-ghat",
+    "name": "Prinsep Ghat",
+    "area": "Strand Road",
+    "city": "Kolkata",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Heritage & Riverfront",
+    "note": "Scenic riverside sunset & boating",
+    "screens": [
+      {
+        "id": "kolkata-beautiful-prinsep-ghat-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-beautiful-eco-park",
+    "name": "Eco Park",
+    "area": "New Town",
+    "city": "Kolkata",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Parks & Culture",
+    "note": "Expansive lake park & Seven Wonders",
+    "screens": [
+      {
+        "id": "kolkata-beautiful-eco-park-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-beautiful-indian-museum",
+    "name": "Indian Museum",
+    "area": "Park Street / Chowringhee",
+    "city": "Kolkata",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Parks & Culture",
+    "note": "Oldest & largest museum in India",
+    "screens": [
+      {
+        "id": "kolkata-beautiful-indian-museum-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kolkata-beautiful-marble-palace",
+    "name": "Marble Palace",
+    "area": "Muktaram Babu Street",
+    "city": "Kolkata",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Heritage & Riverfront",
+    "note": "19th-century neoclassical mansion",
+    "screens": [
+      {
+        "id": "kolkata-beautiful-marble-palace-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-theatre-city-pride-kothrud",
+    "name": "City Pride Kothrud",
+    "area": "Kothrud",
+    "city": "Pune",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Pune's beloved homegrown multiplex",
+    "screens": [
+      {
+        "id": "pune-theatre-city-pride-kothrud-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "pune-theatre-city-pride-kothrud-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pune-theatre-city-pride-kothrud-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pune-theatre-city-pride-kothrud-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pune-theatre-city-pride-kothrud-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pune-theatre-city-pride-kothrud-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-theatre-pvr-icon-pavilion",
+    "name": "PVR Icon Pavilion",
+    "area": "Pavilion Mall, SB Road",
+    "city": "Pune",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Premium central multiplex",
+    "screens": [
+      {
+        "id": "pune-theatre-pvr-icon-pavilion-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "pune-theatre-pvr-icon-pavilion-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pune-theatre-pvr-icon-pavilion-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pune-theatre-pvr-icon-pavilion-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pune-theatre-pvr-icon-pavilion-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pune-theatre-pvr-icon-pavilion-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-theatre-rahul-70mm",
+    "name": "Rahul 70mm",
+    "area": "Shivajinagar",
+    "city": "Pune",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic Single Screens",
+    "note": "Historic Pune cinema hall",
+    "screens": [
+      {
+        "id": "pune-theatre-rahul-70mm-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "pune-theatre-e-square-carnival",
+    "name": "E-Square Carnival",
+    "area": "University Road",
+    "city": "Pune",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Classic Pune multiplex",
+    "screens": [
+      {
+        "id": "pune-theatre-e-square-carnival-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "pune-theatre-e-square-carnival-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "pune-theatre-e-square-carnival-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "pune-theatre-e-square-carnival-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "pune-theatre-e-square-carnival-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "pune-theatre-e-square-carnival-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-temple-shreemant-dagdusheth-halwai-ganpati",
+    "name": "Shreemant Dagdusheth Halwai Ganpati",
+    "area": "Budhwar Peth",
+    "city": "Pune",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Pune's most iconic Ganesha temple",
+    "screens": [
+      {
+        "id": "pune-temple-shreemant-dagdusheth-halwai-ganpati-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-temple-chaturshringi-temple",
+    "name": "Chaturshringi Temple",
+    "area": "Senapati Bapat Road",
+    "city": "Pune",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Hilltop Shakti temple",
+    "screens": [
+      {
+        "id": "pune-temple-chaturshringi-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-temple-parvati-hill-temples",
+    "name": "Parvati Hill Temples",
+    "area": "Parvati Paytha",
+    "city": "Pune",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Peshwa-era hilltop temple complex & city view",
+    "screens": [
+      {
+        "id": "pune-temple-parvati-hill-temples-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-temple-pataleshwar-cave-temple",
+    "name": "Pataleshwar Cave Temple",
+    "area": "Jangli Maharaj Road",
+    "city": "Pune",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "8th-century rock-cut Shiva temple",
+    "screens": [
+      {
+        "id": "pune-temple-pataleshwar-cave-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-temple-iskcon-nvcc",
+    "name": "ISKCON NVCC",
+    "area": "Katraj-Kondhwa Bypass",
+    "city": "Pune",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Grand marble temple in South Pune",
+    "screens": [
+      {
+        "id": "pune-temple-iskcon-nvcc-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-food-vaishali",
+    "name": "Vaishali",
+    "area": "Fergusson College (FC) Road",
+    "city": "Pune",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Cafes & Classics",
+    "note": "Legendary SPDP, dosa & filter coffee",
+    "screens": [
+      {
+        "id": "pune-food-vaishali-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-food-cafe-goodluck",
+    "name": "Cafe Goodluck",
+    "area": "FC Road / Deccan",
+    "city": "Pune",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Cafes & Classics",
+    "note": "Classic bun maska & Irani chai",
+    "screens": [
+      {
+        "id": "pune-food-cafe-goodluck-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-food-vohuman-cafe",
+    "name": "Vohuman Cafe",
+    "area": "Dhole Patil Road",
+    "city": "Pune",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Cafes & Classics",
+    "note": "Cheese omelette & bun maska",
+    "screens": [
+      {
+        "id": "pune-food-vohuman-cafe-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-food-chitale-bandhu-mithaiwale",
+    "name": "Chitale Bandhu Mithaiwale",
+    "area": "Deccan / Bajirao Road",
+    "city": "Pune",
+    "placeType": "food",
+    "category": "food",
+    "group": "Iconic Cafes & Classics",
+    "note": "Famous bakarwadi & sweets",
+    "screens": [
+      {
+        "id": "pune-food-chitale-bandhu-mithaiwale-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-food-bedekar-tea-stall",
+    "name": "Bedekar Tea Stall",
+    "area": "Narayan Peth",
+    "city": "Pune",
+    "placeType": "food",
+    "category": "food",
+    "group": "Local Legends",
+    "note": "Iconic Puneri misal pav",
+    "screens": [
+      {
+        "id": "pune-food-bedekar-tea-stall-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-food-shabree",
+    "name": "Shabree",
+    "area": "FC Road",
+    "city": "Pune",
+    "placeType": "food",
+    "category": "food",
+    "group": "Local Legends",
+    "note": "Authentic Maharashtrian thali",
+    "screens": [
+      {
+        "id": "pune-food-shabree-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-beautiful-shaniwar-wada",
+    "name": "Shaniwar Wada",
+    "area": "Shaniwar Peth",
+    "city": "Pune",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Forts & Heritage",
+    "note": "Historic 1732 Peshwa fortification",
+    "screens": [
+      {
+        "id": "pune-beautiful-shaniwar-wada-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-beautiful-aga-khan-palace",
+    "name": "Aga Khan Palace",
+    "area": "Kalyani Nagar / Nagar Road",
+    "city": "Pune",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Forts & Heritage",
+    "note": "Monumental palace & Gandhi memorial",
+    "screens": [
+      {
+        "id": "pune-beautiful-aga-khan-palace-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-beautiful-sinhagad-fort",
+    "name": "Sinhagad Fort",
+    "area": "Donaje (35 km)",
+    "city": "Pune",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Forts & Heritage",
+    "note": "Classic misty mountain fort hike",
+    "screens": [
+      {
+        "id": "pune-beautiful-sinhagad-fort-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-beautiful-pune-okayama-friendship-garden",
+    "name": "Pune-Okayama Friendship Garden",
+    "area": "Sinhagad Road",
+    "city": "Pune",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Lakes & Gardens",
+    "note": "Serene Japanese-style garden",
+    "screens": [
+      {
+        "id": "pune-beautiful-pune-okayama-friendship-garden-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "pune-beautiful-pashan-lake",
+    "name": "Pashan Lake",
+    "area": "Pashan",
+    "city": "Pune",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Lakes & Gardens",
+    "note": "Birdwatching & calm morning views",
+    "screens": [
+      {
+        "id": "pune-beautiful-pashan-lake-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-theatre-kavitha-theatre",
+    "name": "Kavitha Theatre",
+    "area": "MG Road, Shenoys",
+    "city": "Kochi",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic & Upgraded Halls",
+    "note": "Historic landmark single screen",
+    "screens": [
+      {
+        "id": "kochi-theatre-kavitha-theatre-s1",
+        "name": "Main Screen",
+        "format": "4K Laser Atmos"
+      }
+    ]
+  },
+  {
+    "id": "kochi-theatre-shenoys",
+    "name": "Shenoys",
+    "area": "MG Road",
+    "city": "Kochi",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Classic & Upgraded Halls",
+    "note": "Renovated iconic cinema",
+    "screens": [
+      {
+        "id": "kochi-theatre-shenoys-s1",
+        "name": "Screen 1",
+        "format": "4K Dolby Atmos"
+      },
+      {
+        "id": "kochi-theatre-shenoys-s2",
+        "name": "Screen 2",
+        "format": "4K Atmos"
+      },
+      {
+        "id": "kochi-theatre-shenoys-s3",
+        "name": "Screen 3",
+        "format": "4K"
+      },
+      {
+        "id": "kochi-theatre-shenoys-s4",
+        "name": "Screen 4",
+        "format": "4K"
+      },
+      {
+        "id": "kochi-theatre-shenoys-s5",
+        "name": "Screen 5",
+        "format": "4K"
+      }
+    ]
+  },
+  {
+    "id": "kochi-theatre-pvr-lulu",
+    "name": "PVR",
+    "area": "Lulu Mall, Edappally",
+    "city": "Kochi",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Largest mall multiplex in Kerala",
+    "screens": [
+      {
+        "id": "kochi-theatre-pvr-lulu-s1",
+        "name": "Screen 1",
+        "format": "P[XL]"
+      },
+      {
+        "id": "kochi-theatre-pvr-lulu-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-pvr-lulu-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-pvr-lulu-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-pvr-lulu-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-pvr-lulu-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-pvr-lulu-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-pvr-lulu-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-pvr-lulu-s9",
+        "name": "Screen 9",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-theatre-cin-polis",
+    "name": "Cinépolis",
+    "area": "Centre Square Mall, MG Road",
+    "city": "Kochi",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "11-screen mall multiplex",
+    "screens": [
+      {
+        "id": "kochi-theatre-cin-polis-s1",
+        "name": "Screen 1",
+        "format": "IMAX"
+      },
+      {
+        "id": "kochi-theatre-cin-polis-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-cin-polis-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-cin-polis-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-cin-polis-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-cin-polis-s6",
+        "name": "Screen 6",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-cin-polis-s7",
+        "name": "Screen 7",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-cin-polis-s8",
+        "name": "Screen 8",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-cin-polis-s9",
+        "name": "Screen 9",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-cin-polis-s10",
+        "name": "Screen 10",
+        "format": ""
+      },
+      {
+        "id": "kochi-theatre-cin-polis-s11",
+        "name": "Screen 11",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-temple-chottanikkara-bhagavathy-temple",
+    "name": "Chottanikkara Bhagavathy Temple",
+    "area": "Chottanikkara",
+    "city": "Kochi",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "One of Kerala's most revered Devi temples",
+    "screens": [
+      {
+        "id": "kochi-temple-chottanikkara-bhagavathy-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-temple-ernakulam-shiva-temple",
+    "name": "Ernakulam Shiva Temple",
+    "area": "Durbar Hall Road",
+    "city": "Kochi",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Historic lakeside Shiva temple",
+    "screens": [
+      {
+        "id": "kochi-temple-ernakulam-shiva-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-temple-sree-poornathrayeesa-temple",
+    "name": "Sree Poornathrayeesa Temple",
+    "area": "Tripunithura",
+    "city": "Kochi",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Royal Cochin Vishnu temple",
+    "screens": [
+      {
+        "id": "kochi-temple-sree-poornathrayeesa-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-temple-thrikkakara-vamana-moorthy-temple",
+    "name": "Thrikkakara Vamana Moorthy Temple",
+    "area": "Thrikkakara",
+    "city": "Kochi",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Ancient temple associated with Onam",
+    "screens": [
+      {
+        "id": "kochi-temple-thrikkakara-vamana-moorthy-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-temple-cherai-gowreeshwara-temple",
+    "name": "Cherai Gowreeshwara Temple",
+    "area": "Cherai, Vypeen Island",
+    "city": "Kochi",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Peaceful coastal temple",
+    "screens": [
+      {
+        "id": "kochi-temple-cherai-gowreeshwara-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-food-paragon-restaurant",
+    "name": "Paragon Restaurant",
+    "area": "Lulu Mall, Edappally",
+    "city": "Kochi",
+    "placeType": "food",
+    "category": "food",
+    "group": "Malabar & Coastal Classics",
+    "note": "Iconic Malabar biryani & fish curry",
+    "screens": [
+      {
+        "id": "kochi-food-paragon-restaurant-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-food-dhe-puttu",
+    "name": "Dhe Puttu",
+    "area": "Edappally",
+    "city": "Kochi",
+    "placeType": "food",
+    "category": "food",
+    "group": "Malabar & Coastal Classics",
+    "note": "Creative Kerala puttu specialties",
+    "screens": [
+      {
+        "id": "kochi-food-dhe-puttu-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-food-kashi-art-cafe",
+    "name": "Kashi Art Cafe",
+    "area": "Fort Kochi",
+    "city": "Kochi",
+    "placeType": "food",
+    "category": "food",
+    "group": "Cafes & Classics",
+    "note": "Charming courtyard art cafe",
+    "screens": [
+      {
+        "id": "kochi-food-kashi-art-cafe-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-food-kayees-rahmathulla",
+    "name": "Kayees Rahmathulla",
+    "area": "Mattancherry",
+    "city": "Kochi",
+    "placeType": "food",
+    "category": "food",
+    "group": "Malabar & Coastal Classics",
+    "note": "Heritage dum biryani since 1948",
+    "screens": [
+      {
+        "id": "kochi-food-kayees-rahmathulla-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-food-grand-pavilion",
+    "name": "Grand Pavilion",
+    "area": "MG Road",
+    "city": "Kochi",
+    "placeType": "food",
+    "category": "food",
+    "group": "Malabar & Coastal Classics",
+    "note": "Classic Kerala sadhya & seafood",
+    "screens": [
+      {
+        "id": "kochi-food-grand-pavilion-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-beautiful-fort-kochi-chinese-fishing-nets",
+    "name": "Fort Kochi & Chinese Fishing Nets",
+    "area": "Fort Kochi",
+    "city": "Kochi",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Coast & Heritage",
+    "note": "Iconic sunset nets & colonial lanes",
+    "screens": [
+      {
+        "id": "kochi-beautiful-fort-kochi-chinese-fishing-nets-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-beautiful-marine-drive-kochi",
+    "name": "Marine Drive Kochi",
+    "area": "Ernakulam",
+    "city": "Kochi",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Coast & Heritage",
+    "note": "Backwater walkway & Rainbow Bridge",
+    "screens": [
+      {
+        "id": "kochi-beautiful-marine-drive-kochi-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-beautiful-mattancherry-palace-jew-town",
+    "name": "Mattancherry Palace & Jew Town",
+    "area": "Mattancherry",
+    "city": "Kochi",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Coast & Heritage",
+    "note": "Murals, spice streets & synagogue",
+    "screens": [
+      {
+        "id": "kochi-beautiful-mattancherry-palace-jew-town-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-beautiful-cherai-beach",
+    "name": "Cherai Beach",
+    "area": "Vypeen Island",
+    "city": "Kochi",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Nature & Beaches",
+    "note": "Golden beach meeting backwaters",
+    "screens": [
+      {
+        "id": "kochi-beautiful-cherai-beach-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "kochi-beautiful-mangalavanam-bird-sanctuary",
+    "name": "Mangalavanam Bird Sanctuary",
+    "area": "Ernakulam High Court",
+    "city": "Kochi",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Nature & Beaches",
+    "note": "Urban mangrove sanctuary",
+    "screens": [
+      {
+        "id": "kochi-beautiful-mangalavanam-bird-sanctuary-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-theatre-pvr-acropolis",
+    "name": "PVR Acropolis",
+    "area": "Acropolis Mall, SG Highway",
+    "city": "Ahmedabad",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Popular SG Highway multiplex",
+    "screens": [
+      {
+        "id": "ahmedabad-theatre-pvr-acropolis-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "ahmedabad-theatre-pvr-acropolis-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "ahmedabad-theatre-pvr-acropolis-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "ahmedabad-theatre-pvr-acropolis-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "ahmedabad-theatre-pvr-acropolis-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "ahmedabad-theatre-pvr-acropolis-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-theatre-cin-polis-alphaone",
+    "name": "Cinépolis AlphaOne",
+    "area": "Ahmedabad One Mall, Vastrapur",
+    "city": "Ahmedabad",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Central mall multiplex",
+    "screens": [
+      {
+        "id": "ahmedabad-theatre-cin-polis-alphaone-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "ahmedabad-theatre-cin-polis-alphaone-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "ahmedabad-theatre-cin-polis-alphaone-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "ahmedabad-theatre-cin-polis-alphaone-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "ahmedabad-theatre-cin-polis-alphaone-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "ahmedabad-theatre-cin-polis-alphaone-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-theatre-city-gold",
+    "name": "City Gold",
+    "area": "Ashram Road",
+    "city": "Ahmedabad",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Classic & Multiplex Halls",
+    "note": "Iconic Ahmedabad cinema brand",
+    "screens": [
+      {
+        "id": "ahmedabad-theatre-city-gold-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "ahmedabad-theatre-city-gold-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "ahmedabad-theatre-city-gold-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "ahmedabad-theatre-city-gold-s4",
+        "name": "Screen 4",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-temple-shree-swaminarayan-mandir",
+    "name": "Shree Swaminarayan Mandir",
+    "area": "Kalupur",
+    "city": "Ahmedabad",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "First Swaminarayan temple built in 1822",
+    "screens": [
+      {
+        "id": "ahmedabad-temple-shree-swaminarayan-mandir-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-temple-iskcon-temple",
+    "name": "ISKCON Temple",
+    "area": "SG Highway, Satellite",
+    "city": "Ahmedabad",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Grand marble Radha Govind Dham",
+    "screens": [
+      {
+        "id": "ahmedabad-temple-iskcon-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-temple-hutheesing-jain-temple",
+    "name": "Hutheesing Jain Temple",
+    "area": "Shahibaug",
+    "city": "Ahmedabad",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Intricately carved 1848 white marble temple",
+    "screens": [
+      {
+        "id": "ahmedabad-temple-hutheesing-jain-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-temple-bhadrakali-temple",
+    "name": "Bhadrakali Temple",
+    "area": "Bhadra Fort, Lal Darwaja",
+    "city": "Ahmedabad",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Historic city deity temple",
+    "screens": [
+      {
+        "id": "ahmedabad-temple-bhadrakali-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-temple-vaishno-devi-temple",
+    "name": "Vaishno Devi Temple",
+    "area": "SG Highway",
+    "city": "Ahmedabad",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Popular replica pilgrimage shrine",
+    "screens": [
+      {
+        "id": "ahmedabad-temple-vaishno-devi-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-food-agashiye-house-of-mg",
+    "name": "Agashiye (House of MG)",
+    "area": "Lal Darwaja",
+    "city": "Ahmedabad",
+    "placeType": "food",
+    "category": "food",
+    "group": "Heritage Thalis & Classics",
+    "note": "Rooftop royal Gujarati thali",
+    "screens": [
+      {
+        "id": "ahmedabad-food-agashiye-house-of-mg-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-food-manek-chowk-night-food-market",
+    "name": "Manek Chowk Night Food Market",
+    "area": "Old City",
+    "city": "Ahmedabad",
+    "placeType": "food",
+    "category": "food",
+    "group": "Street Food & Classics",
+    "note": "Iconic late-night street food square",
+    "screens": [
+      {
+        "id": "ahmedabad-food-manek-chowk-night-food-market-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-food-gordhan-thal",
+    "name": "Gordhan Thal",
+    "area": "SG Highway / Bodakdev",
+    "city": "Ahmedabad",
+    "placeType": "food",
+    "category": "food",
+    "group": "Heritage Thalis & Classics",
+    "note": "Generous traditional Gujarati thali",
+    "screens": [
+      {
+        "id": "ahmedabad-food-gordhan-thal-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-food-vishalla",
+    "name": "Vishalla",
+    "area": "Vasna",
+    "city": "Ahmedabad",
+    "placeType": "food",
+    "category": "food",
+    "group": "Heritage Thalis & Classics",
+    "note": "Rustic village-style Gujarati dining",
+    "screens": [
+      {
+        "id": "ahmedabad-food-vishalla-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-food-lucky-tea-stall",
+    "name": "Lucky Tea Stall",
+    "area": "Lal Darwaja",
+    "city": "Ahmedabad",
+    "placeType": "food",
+    "category": "food",
+    "group": "Street Food & Classics",
+    "note": "Unique heritage tea stall",
+    "screens": [
+      {
+        "id": "ahmedabad-food-lucky-tea-stall-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-beautiful-sabarmati-riverfront-atal-bridge",
+    "name": "Sabarmati Riverfront & Atal Bridge",
+    "area": "Sabarmati",
+    "city": "Ahmedabad",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Riverfront & Heritage",
+    "note": "Illuminated promenade & footbridge",
+    "screens": [
+      {
+        "id": "ahmedabad-beautiful-sabarmati-riverfront-atal-bridge-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-beautiful-sabarmati-ashram",
+    "name": "Sabarmati Ashram",
+    "area": "Ashram Road",
+    "city": "Ahmedabad",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Riverfront & Heritage",
+    "note": "Historic residence of Mahatma Gandhi",
+    "screens": [
+      {
+        "id": "ahmedabad-beautiful-sabarmati-ashram-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-beautiful-adalaj-stepwell-rudabai",
+    "name": "Adalaj Stepwell (Rudabai)",
+    "area": "Adalaj (18 km)",
+    "city": "Ahmedabad",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Heritage & Stepwells",
+    "note": "Five-storey carved Indo-Islamic stepwell",
+    "screens": [
+      {
+        "id": "ahmedabad-beautiful-adalaj-stepwell-rudabai-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-beautiful-kankaria-lake",
+    "name": "Kankaria Lake",
+    "area": "Maninagar",
+    "city": "Ahmedabad",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Lakes & Parks",
+    "note": "Circular lakefront with activities & lights",
+    "screens": [
+      {
+        "id": "ahmedabad-beautiful-kankaria-lake-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "ahmedabad-beautiful-sidi-saiyyed-mosque",
+    "name": "Sidi Saiyyed Mosque",
+    "area": "Lal Darwaja",
+    "city": "Ahmedabad",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Heritage & Stepwells",
+    "note": "Iconic intricately carved stone lattice jali",
+    "screens": [
+      {
+        "id": "ahmedabad-beautiful-sidi-saiyyed-mosque-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-theatre-raj-mandir-cinema",
+    "name": "Raj Mandir Cinema",
+    "area": "Bhagwan Das Road, Panch Batti",
+    "city": "Jaipur",
+    "placeType": "theatre",
+    "category": "single",
+    "group": "Classic & Heritage Halls",
+    "note": "World-famous meringue-shaped Art Deco cinema (1976)",
+    "screens": [
+      {
+        "id": "jaipur-theatre-raj-mandir-cinema-s1",
+        "name": "Main Screen",
+        "format": "Single Screen"
+      }
+    ]
+  },
+  {
+    "id": "jaipur-theatre-inox-gt-central",
+    "name": "INOX GT Central",
+    "area": "GT Central Mall, Malviya Nagar",
+    "city": "Jaipur",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Popular mall multiplex",
+    "screens": [
+      {
+        "id": "jaipur-theatre-inox-gt-central-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "jaipur-theatre-inox-gt-central-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "jaipur-theatre-inox-gt-central-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "jaipur-theatre-inox-gt-central-s4",
+        "name": "Screen 4",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-theatre-cin-polis",
+    "name": "Cinépolis",
+    "area": "World Trade Park, Malviya Nagar",
+    "city": "Jaipur",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Iconic Multiplexes",
+    "note": "Grand mall multiplex",
+    "screens": [
+      {
+        "id": "jaipur-theatre-cin-polis-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "jaipur-theatre-cin-polis-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "jaipur-theatre-cin-polis-s3",
+        "name": "Screen 3",
+        "format": ""
+      },
+      {
+        "id": "jaipur-theatre-cin-polis-s4",
+        "name": "Screen 4",
+        "format": ""
+      },
+      {
+        "id": "jaipur-theatre-cin-polis-s5",
+        "name": "Screen 5",
+        "format": ""
+      },
+      {
+        "id": "jaipur-theatre-cin-polis-s6",
+        "name": "Screen 6",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-theatre-golcha-cinema",
+    "name": "Golcha Cinema",
+    "area": "Chaura Rasta, Pink City",
+    "city": "Jaipur",
+    "placeType": "theatre",
+    "category": "multiplex",
+    "group": "Classic & Heritage Halls",
+    "note": "Historic heritage cinema",
+    "screens": [
+      {
+        "id": "jaipur-theatre-golcha-cinema-s1",
+        "name": "Screen 1",
+        "format": ""
+      },
+      {
+        "id": "jaipur-theatre-golcha-cinema-s2",
+        "name": "Screen 2",
+        "format": ""
+      },
+      {
+        "id": "jaipur-theatre-golcha-cinema-s3",
+        "name": "Screen 3",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-temple-govind-dev-ji-temple",
+    "name": "Govind Dev Ji Temple",
+    "area": "City Palace Complex",
+    "city": "Jaipur",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Revered Radha-Krishna royal temple",
+    "screens": [
+      {
+        "id": "jaipur-temple-govind-dev-ji-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-temple-birla-mandir-laxmi-narayan",
+    "name": "Birla Mandir (Laxmi Narayan)",
+    "area": "Tilak Nagar, Moti Dungri",
+    "city": "Jaipur",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Luminous white marble temple",
+    "screens": [
+      {
+        "id": "jaipur-temple-birla-mandir-laxmi-narayan-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-temple-moti-dungri-ganesh-temple",
+    "name": "Moti Dungri Ganesh Temple",
+    "area": "Moti Dungri",
+    "city": "Jaipur",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Iconic hilltop Ganesha temple",
+    "screens": [
+      {
+        "id": "jaipur-temple-moti-dungri-ganesh-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-temple-galtaji-temple-monkey-temple",
+    "name": "Galtaji Temple (Monkey Temple)",
+    "area": "Aravalli Hills",
+    "city": "Jaipur",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Ancient sacred kunds & hilltop shrine",
+    "screens": [
+      {
+        "id": "jaipur-temple-galtaji-temple-monkey-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-temple-shila-devi-temple",
+    "name": "Shila Devi Temple",
+    "area": "Amber Fort Complex",
+    "city": "Jaipur",
+    "placeType": "temple",
+    "category": "temple",
+    "group": "Heritage & Sacred",
+    "note": "Historic royal Kali shrine inside Amber Fort",
+    "screens": [
+      {
+        "id": "jaipur-temple-shila-devi-temple-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-food-laxmi-mishthan-bhandar-lmb",
+    "name": "Laxmi Mishthan Bhandar (LMB)",
+    "area": "Johari Bazaar",
+    "city": "Jaipur",
+    "placeType": "food",
+    "category": "food",
+    "group": "Royal Classics & Sweets",
+    "note": "Iconic dal baati churma & ghewar",
+    "screens": [
+      {
+        "id": "jaipur-food-laxmi-mishthan-bhandar-lmb-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-food-rawat-mishthan-bhandar",
+    "name": "Rawat Mishthan Bhandar",
+    "area": "Station Road, Sindhi Camp",
+    "city": "Jaipur",
+    "placeType": "food",
+    "category": "food",
+    "group": "Royal Classics & Sweets",
+    "note": "Legendary pyaaz kachori",
+    "screens": [
+      {
+        "id": "jaipur-food-rawat-mishthan-bhandar-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-food-lassiwala",
+    "name": "Lassiwala",
+    "area": "MI Road",
+    "city": "Jaipur",
+    "placeType": "food",
+    "category": "food",
+    "group": "Royal Classics & Sweets",
+    "note": "Classic kulhad lassi since 1944",
+    "screens": [
+      {
+        "id": "jaipur-food-lassiwala-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-food-tapri-central",
+    "name": "Tapri Central",
+    "area": "C-Scheme",
+    "city": "Jaipur",
+    "placeType": "food",
+    "category": "food",
+    "group": "Cafes & Experiences",
+    "note": "Famous rooftop chai & snacks",
+    "screens": [
+      {
+        "id": "jaipur-food-tapri-central-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-food-chokhi-dhani",
+    "name": "Chokhi Dhani",
+    "area": "Tonk Road",
+    "city": "Jaipur",
+    "placeType": "food",
+    "category": "food",
+    "group": "Cafes & Experiences",
+    "note": "Rajasthani cultural village & dinner",
+    "screens": [
+      {
+        "id": "jaipur-food-chokhi-dhani-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-beautiful-hawa-mahal",
+    "name": "Hawa Mahal",
+    "area": "Badi Choupad, Pink City",
+    "city": "Jaipur",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Palaces & Forts",
+    "note": "Iconic Palace of Winds facade",
+    "screens": [
+      {
+        "id": "jaipur-beautiful-hawa-mahal-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-beautiful-amber-fort-amer",
+    "name": "Amber Fort (Amer)",
+    "area": "Amer",
+    "city": "Jaipur",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Palaces & Forts",
+    "note": "UNESCO hilltop Rajput fortress & Sheesh Mahal",
+    "screens": [
+      {
+        "id": "jaipur-beautiful-amber-fort-amer-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-beautiful-city-palace",
+    "name": "City Palace",
+    "area": "Jaleb Chowk, Pink City",
+    "city": "Jaipur",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Palaces & Forts",
+    "note": "Grand royal residence & museums",
+    "screens": [
+      {
+        "id": "jaipur-beautiful-city-palace-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-beautiful-jantar-mantar",
+    "name": "Jantar Mantar",
+    "area": "Near City Palace",
+    "city": "Jaipur",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Palaces & Forts",
+    "note": "UNESCO astronomical observatory",
+    "screens": [
+      {
+        "id": "jaipur-beautiful-jantar-mantar-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-beautiful-nahargarh-fort",
+    "name": "Nahargarh Fort",
+    "area": "Aravalli Hills",
+    "city": "Jaipur",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Palaces & Forts",
+    "note": "Panoramic Pink City sunset viewpoint",
+    "screens": [
+      {
+        "id": "jaipur-beautiful-nahargarh-fort-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-beautiful-jal-mahal",
+    "name": "Jal Mahal",
+    "area": "Man Sagar Lake",
+    "city": "Jaipur",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Palaces & Forts",
+    "note": "Picturesque floating palace in the lake",
+    "screens": [
+      {
+        "id": "jaipur-beautiful-jal-mahal-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  },
+  {
+    "id": "jaipur-beautiful-patrika-gate",
+    "name": "Patrika Gate",
+    "area": "Jawahar Circle",
+    "city": "Jaipur",
+    "placeType": "beautiful",
+    "category": "beautiful",
+    "group": "Palaces & Forts",
+    "note": "Vibrant hand-painted ceremonial gate",
+    "screens": [
+      {
+        "id": "jaipur-beautiful-patrika-gate-v1",
+        "name": "Visit",
+        "format": ""
+      }
+    ]
+  }
+]

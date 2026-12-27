@@ -1,0 +1,10 @@
+{
+  "name": "flutter beng",
+  "short_name": "flutter beng",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0E0F14",
+  "theme_color": "#F0B429",
+  "description": "Bengaluru single-screen & multiplex theatre tracker with offline-first SQLite and Firebase cloud sync.",
+  "orientation": "portrait-primary"
+}
